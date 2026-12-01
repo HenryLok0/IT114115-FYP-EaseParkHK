@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:03:24+08:00",
+  "updated_at": "2026-12-02T06:07:48+08:00",
   "park_count": 590,
   "parks": {
     "27": {
@@ -6262,17 +6262,17 @@
         "CV": null
       }
     },
-    "tdc57p1": {
-      "park_id": "tdc57p1",
+    "tdc438p1": {
+      "park_id": "tdc438p1",
       "name_en": "West Kowloon Government Offices",
       "name_tc": "西九龍政府合署",
       "district_en": "Yau Tsim Mong",
       "district_tc": "油尖旺區",
       "displayAddress_en": "No. 11 Hoi Ting Road, Yau Ma Tei, Kowloon",
-      "displayAddress_tc": "香港九龍油麻地海庭道11號",
-      "latitude": 22.31258215,
-      "longitude": 114.1633103,
-      "opening_status": "OPEN",
+      "displayAddress_tc": "九龍油麻地海庭道11號",
+      "latitude": 22.312680465444,
+      "longitude": 114.16339945451,
+      "opening_status": "CLOSED",
       "spaces": {
         "privateCar": null,
         "motorCycle": null,
