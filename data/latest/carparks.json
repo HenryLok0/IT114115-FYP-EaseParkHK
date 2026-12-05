@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:07:48+08:00",
+  "updated_at": "2026-12-05T17:26:46+08:00",
   "park_count": 590,
   "parks": {
     "27": {
@@ -454,8 +454,8 @@
       "longitude": 114.1980958,
       "opening_status": "OPEN",
       "spaces": {
-        "privateCar": 334,
-        "motorCycle": 34,
+        "privateCar": 0,
+        "motorCycle": 0,
         "LGV": 0,
         "HGV": 0,
         "coach": 0,
@@ -474,8 +474,8 @@
       "longitude": 114.19669569,
       "opening_status": "OPEN",
       "spaces": {
-        "privateCar": 236,
-        "motorCycle": 25,
+        "privateCar": 0,
+        "motorCycle": 0,
         "LGV": 0,
         "HGV": 0,
         "coach": 0,
