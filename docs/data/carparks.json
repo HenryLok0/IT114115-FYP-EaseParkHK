@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T23:25:21+08:00",
-  "park_count": 589,
+  "updated_at": "2026-12-08T12:31:18+08:00",
+  "park_count": 590,
   "parks": {
     "27": {
       "park_id": "27",
@@ -11432,6 +11432,26 @@
       "displayAddress_tc": "九龍慈雲山樂華街",
       "latitude": 22.348697844578,
       "longitude": 114.20518185989,
+      "opening_status": "CLOSED",
+      "spaces": {
+        "privateCar": null,
+        "motorCycle": null,
+        "LGV": null,
+        "HGV": null,
+        "coach": null,
+        "CV": null
+      }
+    },
+    "tdc385p1": {
+      "park_id": "tdc385p1",
+      "name_en": "Kwai Chung Hospital Visitor Carpark",
+      "name_tc": "葵涌醫院訪客停車場",
+      "district_en": "Kwai Tsing",
+      "district_tc": "葵青區",
+      "displayAddress_en": "3-15 Kwai Chung Hospital Road, New Territories",
+      "displayAddress_tc": "新界葵涌醫院路3-15號",
+      "latitude": 22.343413514172,
+      "longitude": 114.13257604508,
       "opening_status": "CLOSED",
       "spaces": {
         "privateCar": null,
