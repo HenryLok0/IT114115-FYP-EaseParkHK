@@ -1,6 +1,6 @@
 {
   "horizon_minutes": 30,
-  "snapshot_count": 381,
+  "snapshot_count": 382,
   "persistence": {
     "mae": null,
     "rmse": null,
@@ -15,5 +15,5 @@
   "by_hour_persistence_mae": {},
   "by_district_persistence_mae": {},
   "note": "Need snapshots about 30 minutes apart before MAE/RMSE are defined.",
-  "generated_at": "2026-12-09T21:38:53+08:00"
+  "generated_at": "2026-12-10T12:36:14+08:00"
 }
