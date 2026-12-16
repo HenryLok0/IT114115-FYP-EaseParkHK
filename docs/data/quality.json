@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-15T16:10:26+08:00",
+  "collected_at": "2026-12-16T11:42:26+08:00",
   "park_count": 586,
   "vehicles": {
     "privateCar": {
       "reported": 576,
-      "available": 509,
-      "unavailable": 67,
+      "available": 508,
+      "unavailable": 68,
       "types": {
         "A": 555,
-        "B": 10,
-        "C": 11,
+        "B": 11,
+        "C": 10,
         "other": 0
       },
       "stale": {
-        "over_30min": 55,
-        "over_2h": 24,
-        "over_1d": 2
+        "over_30min": 56,
+        "over_2h": 39,
+        "over_1d": 1
       },
-      "max_lag_minutes": 87936.4,
+      "max_lag_minutes": 14105.4,
       "median_lag_minutes": 3.1,
-      "available_pct": 86.86
+      "available_pct": 86.69
     },
     "motorCycle": {
       "reported": 85,
@@ -32,12 +32,12 @@
         "other": 0
       },
       "stale": {
-        "over_30min": 21,
-        "over_2h": 6,
+        "over_30min": 19,
+        "over_2h": 12,
         "over_1d": 0
       },
-      "max_lag_minutes": 171.3,
-      "median_lag_minutes": 8.6,
+      "max_lag_minutes": 318.2,
+      "median_lag_minutes": 7.2,
       "available_pct": 12.8
     },
     "LGV": {
@@ -51,12 +51,12 @@
         "other": 0
       },
       "stale": {
-        "over_30min": 15,
-        "over_2h": 4,
+        "over_30min": 8,
+        "over_2h": 14,
         "over_1d": 0
       },
-      "max_lag_minutes": 383.1,
-      "median_lag_minutes": 5.6,
+      "max_lag_minutes": 318.2,
+      "median_lag_minutes": 7.6,
       "available_pct": 9.04
     },
     "HGV": {
@@ -71,11 +71,11 @@
       },
       "stale": {
         "over_30min": 8,
-        "over_2h": 5,
+        "over_2h": 7,
         "over_1d": 0
       },
-      "max_lag_minutes": 1402.9,
-      "median_lag_minutes": 13.9,
+      "max_lag_minutes": 807.7,
+      "median_lag_minutes": 38.2,
       "available_pct": 4.27
     },
     "coach": {
@@ -93,8 +93,8 @@
         "over_2h": 0,
         "over_1d": 0
       },
-      "max_lag_minutes": 103.6,
-      "median_lag_minutes": 3.2,
+      "max_lag_minutes": 71.6,
+      "median_lag_minutes": 3.7,
       "available_pct": 1.02
     },
     "CV": {
@@ -112,13 +112,13 @@
         "over_2h": 0,
         "over_1d": 0
       },
-      "max_lag_minutes": 2.5,
+      "max_lag_minutes": 4.1,
       "median_lag_minutes": 2.4,
       "available_pct": 0.17
     }
   },
   "coverage": {
-    "privateCar_available_pct": 86.86,
-    "privateCar_unavailable_pct": 11.43
+    "privateCar_available_pct": 86.69,
+    "privateCar_unavailable_pct": 11.6
   }
 }
