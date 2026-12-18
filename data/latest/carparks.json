@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:58:04+08:00",
+  "updated_at": "2026-12-19T04:02:53+08:00",
   "park_count": 591,
   "parks": {
     "27": {
@@ -844,14 +844,14 @@
     },
     "tdc5p1": {
       "park_id": "tdc5p1",
-      "name_en": "Hopewell Centre",
-      "name_tc": "合和中心",
+      "name_en": "Hopewell Carpark",
+      "name_tc": "合和停車場",
       "district_en": "Wan Chai",
       "district_tc": "灣仔區",
-      "displayAddress_en": "183 Queen’s Road East, Wan Chai, Hong Kong (Entrance on Kennedy Road)",
-      "displayAddress_tc": "香港灣仔皇后大道東183號 (入口於堅尼地道)",
-      "latitude": 22.2745918,
-      "longitude": 114.17167341,
+      "displayAddress_en": "15 Kennedy Road, Wan Chai, Hong Kong Island",
+      "displayAddress_tc": "香港島灣仔堅尼地道15號",
+      "latitude": 22.274798078527,
+      "longitude": 114.17111064991,
       "opening_status": "OPEN",
       "spaces": {
         "privateCar": null,
