@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:06:19+08:00",
+  "updated_at": "2026-12-22T03:19:47+08:00",
   "park_count": 591,
   "parks": {
     "27": {
@@ -6102,26 +6102,6 @@
         "CV": null
       }
     },
-    "tdc358p1": {
-      "park_id": "tdc358p1",
-      "name_en": "Sai Tso Wan Recreation Ground Car Park",
-      "name_tc": "晒草灣遊樂場停車場",
-      "district_en": "Kwun Tong",
-      "district_tc": "觀塘區",
-      "displayAddress_en": "90 SIN FAT ROAD, LAM TIN, KOWLOON",
-      "displayAddress_tc": "九龍藍田茜發道90號",
-      "latitude": 22.303925484555,
-      "longitude": 114.23266223056,
-      "opening_status": "CLOSED",
-      "spaces": {
-        "privateCar": null,
-        "motorCycle": null,
-        "LGV": null,
-        "HGV": null,
-        "coach": null,
-        "CV": null
-      }
-    },
     "tdc346p1": {
       "park_id": "tdc346p1",
       "name_en": "Kwai Shing Swimming Pool Car Park",
@@ -7733,26 +7713,6 @@
       "latitude": 22.455510453498,
       "longitude": 114.16303435611,
       "opening_status": "OPEN",
-      "spaces": {
-        "privateCar": null,
-        "motorCycle": null,
-        "LGV": null,
-        "HGV": null,
-        "coach": null,
-        "CV": null
-      }
-    },
-    "tdc357p1": {
-      "park_id": "tdc357p1",
-      "name_en": "Jordan Valley Park Car Park",
-      "name_tc": "佐敦谷公園停車場",
-      "district_en": "Kwun Tong",
-      "district_tc": "觀塘區",
-      "displayAddress_en": "71 NEW CLEAR WATER BAY ROAD, KWUN TONG, KOWLOON",
-      "displayAddress_tc": "九龍觀塘新清水灣道71號",
-      "latitude": 22.330026360657,
-      "longitude": 114.22190840632,
-      "opening_status": "CLOSED",
       "spaces": {
         "privateCar": null,
         "motorCycle": null,
@@ -11812,6 +11772,46 @@
       "displayAddress_tc": "新界元朗天水圍天壇街",
       "latitude": 22.459082657214,
       "longitude": 113.99671698233,
+      "opening_status": "CLOSED",
+      "spaces": {
+        "privateCar": null,
+        "motorCycle": null,
+        "LGV": null,
+        "HGV": null,
+        "coach": null,
+        "CV": null
+      }
+    },
+    "tdc440p1": {
+      "park_id": "tdc440p1",
+      "name_en": "Jordan Valley Park",
+      "name_tc": "佐敦谷公園",
+      "district_en": "Kwun Tong",
+      "district_tc": "觀塘區",
+      "displayAddress_en": "71 New Clear Water Bay Road, Kwun Tong",
+      "displayAddress_tc": "觀塘新清水灣道71號",
+      "latitude": 22.330010824167,
+      "longitude": 114.22193403596,
+      "opening_status": "CLOSED",
+      "spaces": {
+        "privateCar": null,
+        "motorCycle": null,
+        "LGV": null,
+        "HGV": null,
+        "coach": null,
+        "CV": null
+      }
+    },
+    "tdc441p1": {
+      "park_id": "tdc441p1",
+      "name_en": "Sai Tso Wan Recreation Ground",
+      "name_tc": "晒草灣遊樂場",
+      "district_en": "Kwun Tong",
+      "district_tc": "觀塘區",
+      "displayAddress_en": "90 Sin Fat Road, Lam Tin",
+      "displayAddress_tc": "藍田茜發道90號",
+      "latitude": 22.303946613322,
+      "longitude": 114.23263520121,
       "opening_status": "CLOSED",
       "spaces": {
         "privateCar": null,
