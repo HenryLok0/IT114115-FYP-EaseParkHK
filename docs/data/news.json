@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T14:57:38+08:00",
+  "collected_at": "2026-12-24T22:40:07+08:00",
   "notices": [
     {
       "feed": "Temporary Road Closure",
@@ -147,6 +147,13 @@
       "title_tc": "香港仔魚市場道臨時交通安排",
       "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br /></u></strong><strong><u>Temporary Traffic Arrangement </u></strong><strong><u>on Yue Shi Cheung Road, Aberdeen</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate water works, the section of Yue Shi Cheung Road outside Aberdeen Wholesale Fish Market will be temporarily converted from two-lane two-way traffic into one-lane two-way traffic from 1.00 pm to 7.00 pm dail",
       "content_tc": "<p style=\"text-align: center;\"><strong><u>交</u></strong><strong><u>通</u></strong><strong><u>通</u></strong><strong><u>告<br /></u></strong><strong><u>香港仔魚市場道臨時交通安排</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合水務工程，香港仔魚類批發市場外的一段魚市場道將於2026年8月24日至2027年4月3日，逢星期一至星期六(公眾假期除外)每日下午1時至晚上7時期間，臨時由雙線雙程行車改為單線雙程行車。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 有關地點將設置適當交通標誌，指導駕駛人士。</p>"
+    },
+    {
+      "feed": "Temporary Road Closure",
+      "title_en": "Temporary Traffic and Transport Arrangements in Western District",
+      "title_tc": "西區臨時交通及運輸安排",
+      "content_en": "<p style=\"text-align: center;\"><strong><u><span>TRAFFIC ADVICE<br /></span></u></strong><strong><u><span>Temporary Traffic and Transport Arrangements in Western District</span></u></strong></p>\n<p style=\"text-align: left;\"><span>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that, t</span>o facilitate the tram track renewal works<span>, the following temporary traffic and transport arrangements in Western District will be implemented from 10.00 am on 1 January 2027 to 11.59 pm on ",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>西</u></strong><strong><u>區臨時交通及運輸安排</u></strong></p>\n<p style=\"text-align: left;\">&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合重鋪電車路軌工程，當局將於2027年1月1日上午10時至2027年1月3日晚上11時59分期間，於西區實施以下臨時交通及運輸安排：</p>\n<p style=\"text-align: left; padding-left: 40px;\"><strong>I. <span style=\"text-decoration: underline;\">臨時交通安排</span></strong></p>\n<p style=\"text-align: left; padding-left: 40px;\">A. <span style=\"text-decoration: underline;\">行車線封閉<br /"
     },
     {
       "feed": "Temporary Road Closure",
@@ -332,13 +339,6 @@
     },
     {
       "feed": "Temporary Road Closure",
-      "title_en": "Temporary Traffic Arrangement at Ka On Street, Western District",
-      "title_tc": "西區嘉安街臨時交通安排",
-      "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br /></u></strong><strong><u>Temporary Traffic Arrangement at Ka On Street, Western District</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate cable laying works, the section of left lane of Ka On Street near Des Voeux Road West will be temporarily closed to all vehicular traffic from 10.00 am to 4.00 pm daily on Mondays to Fridays (except Public Holidays) from 2 Octob",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>西區嘉安街臨時交通安排</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合電纜鋪設工程，嘉安街近德輔道西的一段左邊行車線將於2026年10月2日至2026年12月24日，逢星期一至星期五（公眾假期除外）每日上午10時至下午4時期間臨時封閉，禁止所有車輛駛入。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 有關地點將設置適當的交通標誌，指導駕駛人士。</p>"
-    },
-    {
-      "feed": "Temporary Road Closure",
       "title_en": "Extension of Temporary Traffic Arrangement at Pedder Street, Central",
       "title_tc": "延長中環畢打街臨時交通安排",
       "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br /></u></strong><strong><u>Extension of Temporary Traffic Arrangement at Pedder Street, Central</u></strong></p>\n<p><u> </u></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate construction works, the section of the rightmost lane of Pedder Street near Des Voeux Road Central will continue to be temporarily closed to all vehicular traffic from 10.01 am on 30 September 2026 to 10.00 am on 16 March 2027.</p>\n<p>&nbsp",
@@ -504,20 +504,6 @@
       "title_tc": "西灣河興民街臨時交通安排",
       "content_en": "<p style=\"text-align: center;\"><strong><u><span>TRAFFIC ADVICE<br /></span></u></strong><strong><u><span>Temporary Traffic Arrangement on Hing Man Street, Sai Wan Ho</span></u></strong></p>\n<p style=\"text-align: left;\">&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that, to facilitate cable laying works, part of the traffic lane of Hing Man Street, Sai Wan Ho between Holy Cross Path and Hoi Ning Street will be temporarily closed to all vehicular traffic from 10.00 am to 4.00 pm daily on Monda",
       "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>西</u></strong><strong><u>灣</u></strong><strong><u>河興民街</u></strong><strong><u>臨時交通安排</u></strong></p>\n<p style=\"text-align: left;\">&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合電纜鋪設工程，介乎聖十字徑及海寧街之間的一段西灣河興民街部分行車線，將於<span>2026</span>年<span>12</span>月<span>14</span>日至<span>2027</span>年<span>1</span>月<span>2</span>日，逢星期一至星期六<span> (</span>公眾假期除外<span>) </span>每日上午<span>10</span>時至下午<span>4</span>時期間臨時封閉，禁止所有車輛駛入。</p>\n<p style=\"text-"
-    },
-    {
-      "feed": "Temporary Road Closure",
-      "title_en": "Temporary Traffic and Transport Arrangements on Yiu Hing Road, Shau Kei Wan",
-      "title_tc": "筲箕灣耀興道臨時交通及運輸安排",
-      "content_en": "<p style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>TRAFFIC ADVICE</strong></span><br /><span style=\"text-decoration: underline;\"><strong>Temporary Traffic and Transport Arrangements on Yiu Hing Road, Shau Kei Wan</strong></span></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that, to facilitate water mains works, the following temporary traffic and transport arrangements will be implemented at Yiu Hing Road, Shau Kei Wan from 10.00 am to 4.00 p",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>筲箕灣</u></strong><strong><u>耀興道臨時交通及運輸安排</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合水務工程，當局將於2026年12月7日至2026年12月24日，逢星期一至五（公眾假期除外）每日上午10時至下午4時期間，於筲箕灣耀興道實施以下臨時交通及運輸安排：</p>\n<p style=\"padding-left: 40px;\"><strong>I.&nbsp; &nbsp; &nbsp; <u>行車線封閉</u></strong></p>\n<p style=\"padding-left: 80px;\">近東欣苑歡欣閣的耀興道(南行)部分行車線將會臨時封閉，禁止所有車輛駛入。</p>\n<p style=\"padding-left: 40px;\"><strong>II.&nbsp; &nbsp; &nbsp;<u>臨時遷移專線小巴站</u>"
-    },
-    {
-      "feed": "Temporary Road Closure",
-      "title_en": "Extension of Temporary Traffic Arrangement on Hong Yue Street, Quarry Bay",
-      "title_tc": "延長鰂魚涌康愉街臨時交通安排",
-      "content_en": "<p style=\"text-align: center;\"><strong><u><span>TRAFFIC ADVICE<br /></span></u></strong><strong><u>Extension of Temporary Traffic Arrangement on Hong Yue Street, Quarry Bay</u></strong></p>\n<p style=\"text-align: left;\">&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that, to facilitate water mains works, the section of Hong Yue Street, Quarry Bay near Hong Shing Street will continue to be temporarily converted from two-lane two-way traffic into one-lane two-way traffic for the following period",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>延長鰂魚涌康愉街臨時交通安排</u></strong></p>\n<p style=\"text-align: left;\">&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合水務工程，鰂魚涌近康盛街的一段康愉街將於下列時段，繼續由雙線雙程行車臨時改為單線雙程行車：</p>\n<p style=\"text-align: left; padding-left: 40px;\">(a) 2026年11月28日上午10時至2026年11月29日下午6時；及 <br />(b) 2026年12月1日至2026年12月24日期間，逢星期一至六每日上午10時至下午4時。</p>\n<p style=\"text-align: left; padding-left: 40px;\">有關地點已設置適當交通標誌，指導駕駛人士。</p>\n<p></p>"
     },
     {
       "feed": "Temporary Road Closure",
@@ -1095,6 +1081,13 @@
     },
     {
       "feed": "Temporary Road Closure",
+      "title_en": "Temporary Traffic and Transport Arrangements on Kai Tin Road, Lam Tin",
+      "title_tc": "藍田啟田道臨時交通及運輸安排",
+      "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br />Temporary Traffic and Transport Arrangements on Kai Tin Road, Lam Tin<br /></u></strong></p>\n<p><span>&nbsp; &nbsp; &nbsp; &nbsp;Members of the public are advised that to facilitate drainage works, the following temporary traffic</span> and transport <span>arrangements will be implemented in Lam Tin from 11.00 pm to 6.00 am daily during the period from 28 December 2026 to 30 January 2027 (except Public Holidays):-</span></p>\n<ol>\n<li>",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br />藍田啟田道臨時交通及運輸安排<br /></u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合渠務工程，當局將於<span>2026</span>年12月28日至<span>2027</span>年<span>1</span>月<span>30日</span>期間（公眾假期除外），每日晚上<span>11</span>時至上午<span>6</span>時在藍田實施以下臨時交通及運輸安排：<span>- </span></p>\n<ol>\n<li><u>行車線封閉</u></li>\n</ol>\n<p style=\"padding-left: 40px;\">啟田道（南行）由其與德田街交界以南約90米處起，至同一交界以南約110米處止的行車線將會臨時封閉，禁止所有車輛駛入。</p>\n<ol start=\"2\">\n<li><u>行車方向安排</u></li>\n</ol>\n<p style=\"padding-left: 40px"
+    },
+    {
+      "feed": "Temporary Road Closure",
       "title_en": "Temporary Traffic and Transport Arrangements on Kwun Tong Road, Kwun Tong",
       "title_tc": "觀塘觀塘道臨時交通及運輸安排",
       "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br />Temporary Traffic and Transport Arrangements on Kwun Tong Road, Kwun Tong<br /></u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate drainage works, the following temporary traffic and transport arrangements will be implemented on Kwun Tong Road from 1.00 am to 5.30 am daily during the period from 28 December 2026 to 31 January 2027:-</p>\n<ol>\n<li><strong> </strong><strong><u>Lane Closure</u></stron",
@@ -1564,6 +1557,20 @@
     },
     {
       "feed": "Temporary Road Closure",
+      "title_en": "Extension of Temporary Road Closure on Nim Wan Road, Tuen Mun",
+      "title_tc": "延長屯門稔灣路臨時道路封閉實施期限",
+      "content_en": "<div style=\"text-align: center;\"><strong>TRANSPORT DEPARTMENT NOTICE</strong></div>\n<div style=\"text-align: center;\"><strong> </strong></div>\n<div style=\"text-align: center;\"><strong><u>Extension of Temporary Road Closure on Nim Wan Road, Tuen Mun</u></strong></div>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Notice is hereby given that to facilitate blasting works, a section of Nim Wan Road from its junction with the access road to West New Territories Landfill to a p",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>運輸署公告</u></strong></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"><strong><u>延長屯門稔灣路臨時道路封閉實施期限</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 現公布為配合爆破工程，稔灣路由其與往新界西堆填區的通道的交界處起，至同一交界處以南約620米處止的一段稔灣路，將繼續於2027年1月8日至2027年7月7日期間(2027年3月13日、20日、27日、4月3日、10日、17日及24日除外)，逢星期一至星期六(公眾假期除外)每日下午4時30分至下午6時期間臨時封閉20分鐘，禁止所有車輛駛入。</p>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 有關地點已設置適當交通標誌，指導駕駛人士。駕駛人士請遵照現場指示。</p>\n<p></"
+    },
+    {
+      "feed": "Temporary Road Closure",
+      "title_en": "Temporary Traffic Arrangements on Lung Fu Road and Wong Chu Road, Tuen Mun",
+      "title_tc": "屯門龍富路及皇珠路臨時交通安排",
+      "content_en": "<div style=\"text-align: center;\"><strong>TRANSPORT DEPARTMENT NOTICE</strong></div>\n<div style=\"text-align: center;\"><strong> </strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic Arrangements on Lung Fu Road and Wong Chu Road, Tuen Mun</u></strong></div>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Notice is hereby given that the following temporary traffic arrangements will be implemented from 10.00 pm to 06.00 am of the following day daily on ",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>運輸署公告</u></strong></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"><strong><u>屯門龍富路及皇珠路臨時交通安排</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 現公布當局將於2026年12月31日至2027年2月5日期間，逢星期一至星期四（公眾假期除外）每日晚上10時起至翌日上午6時止實施下列臨時交通安排，以配合道路工程﹕</p>\n<p><strong><u> </u></strong></p>\n<ol style=\"list-style-type: lower-roman;\">\n<li style=\"list-style-type: none;\">\n<ol style=\"list-style-type: lower-roman;\">\n<li>龍富路北行由近龍門居處起至其與皇珠路東行"
+    },
+    {
+      "feed": "Temporary Road Closure",
       "title_en": "Temporary Traffic and Transport Arrangements on Castle Peak Road – Lam Tei, Tuen Mun",
       "title_tc": "屯門青山公路—藍地段臨時交通及運輸安排",
       "content_en": "<div style=\"text-align: center;\"><strong><span>Temporary Traffic and Transport Arrangements </span></strong></div>\n<div style=\"text-align: center;\"><strong><u><span>on Castle Peak Road &ndash; Lam Tei, Tuen Mun</span></u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that in order to facilitate the road maintenance works on Castle Peak Road &ndash; Lam Tei, the following temporary traffic and transport arrangements will be implemented on<strong> 1",
@@ -1627,6 +1634,13 @@
     },
     {
       "feed": "Temporary Road Closure",
+      "title_en": "Extension of Temporary Traffic Arrangements on Lai King Hill Road, Kwai Chung",
+      "title_tc": "延長葵涌荔景山路臨時交通安排",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Extension of Temporary Traffic Arrangements </u></strong><strong><u>on Lai King Hill Road</u></strong><strong><u>, Kwai Chung<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that to facilitate drainage works, the following temporary traffic arrangements on Lai King",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>延長葵涌荔景山路</u></strong><strong><u>臨</u></strong><strong><u>時</u></strong><strong><u>交</u></strong><strong><u>通</u></strong><strong><u>安</u></strong><strong><u>排</u></strong></div>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合渠務工程，荔景山路將於2026年12月31日下午6時01分至2027年1月4日上午10時繼續實施下列臨時交通及運輸安排：</p>\n<p><s"
+    },
+    {
+      "feed": "Temporary Road Closure",
       "title_en": "Temporary Traffic Arrangements on Stonecutters Bridge",
       "title_tc": "昂船洲大橋臨時交通安排",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic Arrangements on Stonecutters Bridge</u></strong></div>\n<p><u> </u></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; To facilitate road works, motorists are advised that parts of the traffic lanes on Stonecutters Bridge (Airport Bound) will be temporarily closed daily from 11.00 pm to 6.00 am of the fo",
@@ -1659,6 +1673,13 @@
       "title_tc": "青衣北岸公路臨時交通安排",
       "content_en": "<p style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong><strong><u>Temporary Traffic Arrangements on Tsing Yi North Coastal Road</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate road works, parts of the traffic lanes on Tsing Yi North Coastal Road (Airport bound) between Ngau Kok Wan and North West Tsing Yi Interchange will be temporarily closed from 9.00 am to 5.00 pm daily during the period from ",
       "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>青衣北岸公路</u></strong><strong><u>臨時交通安排</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合道路工程，青衣北岸公路(機埸方向)介乎牛角灣與青衣西北交匯處之間的部份行車線，將於2026年12月4至31日期間 (星期日及公眾假期除外) ，每日上午9時至下午5時臨時封閉。</p>\n&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請小心駕駛及保持忍讓。駕駛人士請留意傳媒廣播或瀏覽運輸署網頁(www.td.gov.hk)，獲取最新交通消息。有關地點將設置適當的交通標誌，指導駕駛人士。&nbsp;&nbsp;"
+    },
+    {
+      "feed": "Temporary Road Closure",
+      "title_en": "Temporary Traffic Arrangements on Wo Yi Hop Road, Kwai Chung",
+      "title_tc": "葵涌和宜合道及梨樹路臨時交通安排",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic</u></strong><strong><u> </u></strong><strong><u>Arrangements on Wo Yi Hop Road, Kwai Chung<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that to facilitate drainage repair works, the following temporary traffic and transport arrangements on Wo Yi Hop Road will be implemented from 12.30 a.m. to 5.30 am daily f",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>葵涌和宜合道及梨樹路臨時交通安排<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合渠務工程，當局將於2027年1月4日至2027年1月29日及2027年2月15日至2027年2月26日（星期日及公眾假期除外），每天上午12時30分至上午5時30分 ，在葵涌和宜合道及梨樹路實施以下臨時交通及運輸安排：</p>\n<p><strong>(I)&nbsp; &nbsp; &nbsp;</strong><strong><u>行車線封閉</u></strong></p>\n<p style=\"padding-left: 40px;\">由打磚坪街至青山公路－葵涌段之間的和宜合道(西行)行車線將會臨時封閉，禁止所有車輛駛入。</p>\n<p><strong>(II)&nbsp; &nbsp"
     },
     {
       "feed": "Temporary Road Closure",
@@ -1904,6 +1925,13 @@
       "title_tc": "觀塘高嶺道長度超逾7米車輛臨時禁區",
       "content_en": "<div style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\">ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)</span></strong></div>\n<div style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\"> </span></strong></div>\n<div style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\">Temporary Prohibited Zone For Vehicles Exceeding 7 Metres In Length </span></strong></div>\n<div style=\"text-align: center;\"><strong><span style=\"te",
       "content_tc": "<div style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\">道路交通(交通管制)規例(第374G章)</span></strong></div>\n<div style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\"> </span></strong></div>\n<div style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\">觀塘高嶺道長度超逾7米車輛臨時禁區</span></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp;本人現行使《道路交通<span>(</span>交通管制<span>)</span>規例》<span>(</span>第<span>374G</span>章<span>)</span>第<span>14(1)(</s"
+    },
+    {
+      "feed": "Prohibited Zone",
+      "title_en": "Restricted Zones On Ying Yip Road And Chak Fuk Road,  Tseung Kwan O",
+      "title_tc": "將軍澳影業路及集福路限制區",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>TRANSPORT DEPARTMENT</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>RESTRICTED ZONES ON YING YIP ROAD AND CHAK FUK ROAD,&nbsp;</strong><strong>TSEUNG KWAN O</strong></span></div>\n<p></p>\n<p>&nbsp;",
+      "content_tc": "<div style=\"text-align: center;\">\n<p><span style=\"text-decoration: underline;\"><strong>運輸署<br /></strong><strong>道路交通</strong><strong>(</strong><strong>交通管制</strong><strong>)</strong><strong>規例</strong><strong>(</strong><strong>第</strong><strong>374G</strong><strong>章</strong><strong>)<br /></strong></span><strong><span style=\"text-decoration: underline;\">將軍澳影業路及集福路限制區</span><br /><br /></strong></p>\n</div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 本人現行使《道路交通(交通管制)規例》(第374G章)第14(1)(b)條所賦予的權力，下令由2026"
     },
     {
       "feed": "Prohibited Zone",
@@ -2348,6 +2376,13 @@
     },
     {
       "feed": "Special Traffic and Transport Arrangement",
+      "title_en": "Cross-boundary Transport Services and Special Traffic Arrangements  for Christmas holidays [Festival/Events]",
+      "title_tc": "聖誕節假期前後的跨境運輸服務及特別交通安排 [節慶/活動]",
+      "content_en": "<div style=\"text-align: center;\"><strong>Cross-boundary Transport Services and Special Traffic Arrangements </strong></div>\n<div style=\"text-align: center;\"><strong><u>before and after Christmas holidays</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; The Transport Department (TD) anticipates that the passenger and vehicle traffic at land-based boundary control points (BCPs) will significantly increase before and after Christmas holidays (from December 24 to 27, 2026), especially amid th",
+      "content_tc": "<div style=\"text-align: center;\"><strong>交通通告</strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>聖誕節假期前後的</u></strong><strong><u>跨境</u></strong><strong><u>運輸</u></strong><strong><u>服務及特別交通安排</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; 運輸署預計聖誕節假期前後（2026年12月24至27日），各陸路口岸的人流及車流將顯著增加，尤其12月27日（星期日）下午至傍晚時段預期將是回港高峰，公共運輸服務的等候時間會較長。運輸署呼籲跨境出行人士應及早妥善計劃行程，預留充裕交通時間，盡量避免於繁忙時間出行，並注意主要車站和口岸廣播的最新資訊。<br /><br />&nbsp; &nbsp; &nbs"
+    },
+    {
+      "feed": "Special Traffic and Transport Arrangement",
       "title_en": "Temporary Traffic Arrangements on Castle Peak Road – Lam Tei, Tuen Mun",
       "title_tc": "屯門青山公路—藍地段臨時交通安排",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u><span>Temporary Traffic Arrangements on Castle Peak Road &ndash; Lam Tei, Tuen Mun</span></u></strong></div>\n<p><br />&nbsp; &nbsp; Motorists are advised that in order to facilitate the road maintenance works, the following temporary traffic arrangements will be implemented from 11.00 pm to 6.00 am of the follow",
@@ -2387,13 +2422,6 @@
       "title_tc": "粉嶺聯盛街臨時交通安排 [道路工程]",
       "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Traffic Advice</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Temporary Traffic Arrangements on Luen Shing Street, Fanling</strong></span></div>\n<div style=\"text-align: left;\"><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that, to facilitate watermains laying works, the following temporary traffic arrangements will be implemented on Luen Sh",
       "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>交通通告</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>粉嶺聯盛街臨時交通安排</strong></span></div>\n<div style=\"text-align: left;\"><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合水務工程，粉嶺聯盛街將實施以下臨時交通安排：</div>\n<div style=\"text-align: left;\"><strong><br />1) </strong><span style=\"text-decoration: underline;\"><strong>道路封閉<br /><br /></strong></span></div>\n<ol style=\"list"
-    },
-    {
-      "feed": "Special Traffic and Transport Arrangement",
-      "title_en": "Extension of Temporary Traffic and Transport Arrangements on Tai Po Road – Tai Po Kau [Road Works]",
-      "title_tc": "延長大埔公路–大埔滘段的臨時交通及運輸安排 [道路工程]",
-      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Traffic Advice</strong></span></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u><span>Extension of Temporary Traffic and Transport Arrangements </span></u></strong><strong><u><span>on Tai Po Road &ndash; Tai Po Kau</span></u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that to facilitate drainage works, the ",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>延長大埔公路&ndash;大埔滘段的臨時交通</u></strong><strong><u>及運輸</u></strong><strong><u>安排</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合渠務工程，大埔公路－大埔滘段將於2026年12月11日至2026年12月24日，逢星期一至星期六（公眾假期除外）每日上午10時至下午4時繼續實施以下臨時交通及運輸安排。</p>\n<p style=\"padding-left: 40px;\"><strong>(I)&nbsp; &nbsp; <u>行車方向</u></strong><strong><u>安排</"
     },
     {
       "feed": "Special Traffic and Transport Arrangement",
@@ -2621,13 +2649,6 @@
     },
     {
       "feed": "Special Traffic and Transport Arrangement",
-      "title_en": "Temporary Traffic Arrangement on Kwong Wang Street, Tai Po [Road Works]",
-      "title_tc": "大埔廣宏街臨時交通安排 [道路工程]",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Transport Department Notice</u></strong></div>\n<div style=\"text-align: center;\"><strong> </strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic Arrangement on K</u></strong><strong><u>wong Wang Street</u></strong><strong><u>, Tai Po</u></strong></div>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate road works, the following temporary traffic arrangements will be implemented",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>大埔廣宏街</u></strong><strong><u>臨時交通安排</u></strong></div>\n<p><u> </u></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合道路工程，廣宏街將於2026年7月13日至2026年12月24日，逢星期一至星期六（公眾假期除外）每日上午10時至下午4時，實施下列臨時交通安排：</p>\n<p><strong> </strong></p>\n<div style=\"padding-left: 40px;\"><strong>(I)&nbsp; &nbsp; <u>禁止車輛轉向</u></strong></div>\n<br />\n<p style=\"pa"
-    },
-    {
-      "feed": "Special Traffic and Transport Arrangement",
       "title_en": "Temporary Traffic Arrangements on Jockey Club Road, Fanling [Road Works]",
       "title_tc": "粉嶺馬會道臨時交通安排 [道路工程]",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic Arrangements on Jockey Club Road, Fanling</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate road works, the slow lane of Jockey Club Road northbound from a point about 105 metres south of its junction with San Wan Road to a point about 125 metres south of the same junction will be temporarily closed to al",
@@ -2849,13 +2870,6 @@
       "title_tc": "港珠澳大橋香港口岸交通安排",
       "content_en": "<p style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong><strong><u>Transport Arrangements for </u></strong><strong><u>Hong Kong-Zhuhai-Macao Bridge Hong Kong Port</u></strong></p>\n<p><span></span>&nbsp; &nbsp; &nbsp; &nbsp; With the normal travel between Hong Kong and the Mainland will be resumed in phases starting 8 January 2023, members of the public are advised that the transport arrangements for Hong Kong-Zhuhai-Macao Bridge Hong Kong Port will be as follows:</p>\n<p></p>\n<",
       "content_tc": "<p style=\"text-align: center;\"><span style=\"font-size: 14pt;\"><strong><u>交通通告<br /></u></strong><strong><u>港珠澳大橋香港口岸交通安排</u></strong></span></p>\n<p><span style=\"font-size: 14pt;\">&nbsp; &nbsp; &nbsp; &nbsp; 香港與內地將於2023年1月8日起實施首階段通關，市民請注意，港珠澳大橋香港口岸的交通安排如下︰</span></p>\n<div style=\"padding-left: 40px;\"><span style=\"font-size: 14pt;\">(1) 港珠澳大橋穿梭巴士（金巴）的香港-珠海線及香港&ndash;澳門線，將於2023年1月8日凌晨零時零一分起恢復24小時運作。上述路線將加強服務至平均約30分鐘一班(深宵時段班次或較疏)。</span></div>\n<p></p>\n<div style=\"padding-left: 40px;\"><span style=\"font"
-    },
-    {
-      "feed": "Special Traffic and Transport Arrangement",
-      "title_en": "Special Transport Arrangements for Hong Kong-Zhuhai-Macao Bridge Shuttle Bus Service",
-      "title_tc": "港珠澳大橋穿梭巴士服務特別交通安排",
-      "content_en": "<p style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong><strong><u>Special Transport Arrangements for </u></strong><strong><u>Hong Kong-Zhuhai-Macao Bridge Shuttle Bus Service</u></strong></p>\n<p><span></span>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the service of Hong Kong-Zhuhai-Macao Bridge Shuttle Bus (Gold Bus) will be revised as follows:</p>\n<p><u> </u></p>\n<div style=\"padding-left: 40px;\"><u>Hong Kong &ndash; Macao route</u></div>\n<div style=\"p",
-      "content_tc": "<p style=\"text-align: center;\"><span style=\"font-size: 14pt;\"><strong><u>交通通告<br /></u></strong><strong><u>港珠澳大橋穿梭巴士服務特別交通安排</u></strong></span></p>\n<p><span style=\"font-size: 14pt;\">&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，港珠澳大橋穿梭巴士（金巴）的跨境服務將作出以下調整如下︰</span></p>\n<div style=\"padding-left: 40px;\"><span style=\"font-size: 14pt;\"><u>香港</u><u> &ndash; </u><u>澳門線</u></span></div>\n<div style=\"padding-left: 40px;\"><span style=\"font-size: 14pt;\">香港 &ndash; 澳門線(來回方向)於2023年1月5日起均恢復現場售票安排。該路線的班次將於2023年1月8日起增加至平均"
     },
     {
       "feed": "Special Traffic and Transport Arrangement",
@@ -4427,13 +4441,6 @@
     },
     {
       "feed": "Other Notices",
-      "title_en": "Suspension of Bicycle Parking Spaces in Sheung Shui",
-      "title_tc": "臨時封閉上水單車泊車處",
-      "content_en": "<div style=\"text-align: center;\"><strong><u><span>Traffic Advice</span></u></strong></div>\n<div style=\"text-align: center;\"><strong><u><span>Suspension of Bicycle Parking Spaces </span></u></strong><strong><u>in Sheung Shui</u></strong></div>\n<p><span><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that in order to facilitate a joint-departmental clearance operation, the bicycle parking spaces on the footpath beside Pak Wo Road near Ping Chi House, Tai Ping Estate, She",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>臨時封閉</u></strong><strong><u>上水單車</u></strong><strong><u>泊車處</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合政府部門進行聯合清理行動，由2026年12月22日上午8時至2026年12月24日下午1時，位於上水百和路旁的行人路（近太平邨平治樓）的單車泊車處將暫停使用。<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 所有在上述期間留在單車泊車處的物品(包括單車)將全被移走。當局將會在該等單車泊車處預先張貼通告，提醒市民須在單車泊車處暫停使用前取回所有物品。<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 如有任何查詢，請致電"
-    },
-    {
-      "feed": "Other Notices",
       "title_en": "Opening of Fung Lam Road, Fanling",
       "title_tc": "粉嶺鳳林路啟用",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Opening of Fung Lam Road, Fanling</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that Fung Lam Road, Fanling will be opened at 10.00 am on 13 November 2026 (Friday). Appropriate traffic signs and road markings will be erected onsite to guide motorists.</p>",
@@ -4627,6 +4634,13 @@
       "title_tc": "暫時停用元朗落馬洲路近落馬洲徑收費錶泊車位",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Suspension of Metered Parking Spaces</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>at Lok Ma Chau Road near Lok Ma Chau Path, Yuen Long</u></strong></div>\n<p><br />　　Motorists are advised that, to facilitate ground investigation works, part of the parking spaces at Lok Ma Chau Road near Lok Ma Chau Path, Yuen Long will be temporarily suspended durin",
       "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>暫時停用元朗落馬洲路</u></strong><strong><u>近落馬洲徑</u></strong><strong><u>收費錶泊車位</u></strong></div>\n<p><br />　　駕駛人士請注意，為配合地下鑽探工程，位於元朗落馬洲路近落馬洲徑的部分收費錶停車位，將於下述時段暫時停用：<br /><br /><strong><u>2027</u></strong><strong><u>年</u></strong><strong><u>1</u></strong><strong><u>月</u></strong><strong><u>4</u></strong><strong><u>日上午</u></strong><strong><u>10</u></strong><strong><u>時至</u></strong><strong><u>2027</"
+    },
+    {
+      "feed": "Other Notices",
+      "title_en": "Extension of Temporary Suspension of Metered Parking Spaces on Lam Hau Tsuen Road, Yuen Long",
+      "title_tc": "延長臨時停用元朗欖口村路收費錶泊車位的實施期限",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Extension of </u></strong><strong><u>Temporary Suspension of Metered Parking Spaces on</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Lam Hau Tsuen Road</u></strong><strong><u>, Yuen Long</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate watermain laying works, 10 metered parking spaces (Nos. 23017A, 23017B, 23018",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>延長臨時停用元朗欖口村路收費錶泊車位的實施期限</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合水管鋪設工程，位於欖口村路基督教香港信義會宏信書院對面的10個收費錶泊車位(第23017A、23017B、23018A、23018B、23019A、23019B、23026A、23026B、23027A及23027B號)，將於2027年1月2日上午8時至2027年2月25日晚上8時繼續臨時停用。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 有關地點已設置適當交通標誌，指導駕駛人士。</p>"
     },
     {
       "feed": "Other Notices",
@@ -4917,13 +4931,6 @@
     },
     {
       "feed": "Other Notices",
-      "title_en": "Temporary Traffic Arrangement on Castle Peak Road – So Kwun Wat and Castle Peak Road – Tai Lam, Tuen Mun",
-      "title_tc": "屯門青山公路—掃管笏段及青山公路—大欖段臨時交通安排",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u><span>Temporary Traffic Arrangement on </span></u></strong></div>\n<div style=\"text-align: center;\"><strong><u><span>Castle Peak Road &ndash; So Kwun Wat and Castle Peak Road &ndash; Tai Lam, Tuen Mun</span></u></strong></div>\n<p></p>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that in order to facilitate road works, the following t",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>屯門青山公路</u></strong><strong><u>&mdash;</u></strong><strong><u>掃管笏</u></strong><strong><u>段及青山公路</u></strong><strong><u>&mdash;</u></strong><strong><u>大欖</u></strong><strong><u>段臨時交</u></strong><strong><u>通</u></strong><strong><u>安</u></strong><strong><u>排</u></strong></div>\n<p></p>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合道路工程，屯門青山公路&mdash;掃管笏段及青山公路&"
-    },
-    {
-      "feed": "Other Notices",
       "title_en": "Public Light Bus Parking Spaces at Castle Peak Road – Castle Peak Bay near Come On Building, Tuen Mun",
       "title_tc": "屯門青山公路—青山灣段近金安大廈公共小巴泊車位",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u><span>Public Light Bus Parking Spaces at Castle Peak Road &ndash; Castle Peak Bay near Come On Building, Tuen Mun<br /><br /></span></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that with effect from 21 November 2026, the Public Light Bus Stands located at Castle Peak Road &ndas",
@@ -5005,13 +5012,6 @@
       "title_tc": "荃灣荃景圍臨時交通及運輸安排",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic and Transport Arrangements on Tsuen King Circuit, Tsuen Wan</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that to facilitate road works, the following temporary traffic and transport arrangements will be implemented on Tsuen King Circuit from 9.30 pm to 5.30 am of the following day on 28 and 30 December 2026:</p>\n<",
       "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告</u></strong><strong><u><br /></u></strong><strong><u>荃灣荃景圍臨時交通及運輸安排</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合道路工程，當局將於2026年12月28日及30日，下午9時30分至翌日上午5時30分，在荃景圍實施下列臨時交通及運輸安排：</p>\n<p style=\"padding-left: 40px;\"><strong><u>行車線封閉</u></strong></p>\n<div style=\"padding-left: 80px;\">-&nbsp; &nbsp;荃景圍近荃景花園第二期的一段行車線將會臨時由雙線雙程行車改為單線雙程行車。<br /><br /></div>\n<p style=\"padding-left: 40px;\"><strong><u>遷移巴士站</u></strong></p>\n<div style=\"padding-left: 8"
-    },
-    {
-      "feed": "Other Notices",
-      "title_en": "Temporary Relocation of Bus Stops at Lantau Link Bus-bus Interchange",
-      "title_tc": "臨時遷移青嶼幹線巴士轉乘站的巴士站",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Relocation of Bus Stops at Lantau Link Bus-bus Interchange</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that to facilitate cable duct laying works, the following bus stops at Lantau Link Bus-bus Interchange (airport bound) will be temporarily relocated from 10.00 am to 4.00 pm daily from 21 to 24 December 2026:</p>\n<table",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告</u></strong><strong><u><br /></u></strong><strong><u>臨時遷移青嶼幹線巴士轉乘站的巴士站</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合電纜管道鋪設工程，以下位於青嶼幹線巴士轉乘站(往機場方向)的巴士站，將於2026年12月21日至24日，每日上午10時至下午4時期間臨時遷移：</p>\n<table border=\"1\" style=\"border-collapse: collapse; margin-left: auto; margin-right: auto; width: 755px; height: 99px;\">\n<tbody>\n<tr style=\"height: 46px;\">\n<td style=\"width: 498.679px; text-align: center; height: 46px;\">\n<p><strong>路線</strong></p>"
     },
     {
       "feed": "Other Notices",
@@ -7409,6 +7409,83 @@
     },
     {
       "feed": "Clearways",
+      "title_en": "Restricted Zone in Yin Kong Road, Kwu Tung North",
+      "title_tc": "古洞北燕崗路限制區",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)<br /></u></strong><strong><u>RESTRICTED ZONES IN YIN KONG ROAD, KWU TUNG NORTH</u></strong></div>\n<p><span> </span></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;In exercise of the powers vested in me under regulation 14(1)(b) of the Road Traffic (Traffic Control) Regulations, Chapter 374G, I hereby direct that with effect from 9.00 a.m. on 7 December 2026, the following road sections will be designated as ",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>道路交通</u></strong><strong><u>(</u></strong><strong><u>交通管制</u></strong><strong><u>)</u></strong><strong><u>規例</u></strong><strong><u>(</u></strong><strong><u>第</u></strong><strong><u>374G</u></strong><strong><u>章</u></strong><strong><u>)<br /></u></strong><strong><u>古洞北燕崗路限制區</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;本人現行使《道路交通(交通管制)規例》(第374G章)第14(1)(b)條所賦予的權力，下令由2026年12月7日上午9時起，下列路段將劃為每日上午7時至下午7時限制區：</p>\n<ol style=\"list-style-type: lower-alpha;\">\n<l"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "RECISSION OF RESTRICTED ZONE ON HAI WING ROAD, FANLING",
+      "title_tc": "撤銷粉嶺凱榮路限制區",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (Chapter 374 SUB. LEG. G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>RECISSION OF RESTRICTED ZONE ON HAI WING ROAD, FANLING</strong></span></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; In exercise of the powers vested in me under regulation 14(1)(b) of the Road Traffic (Traffic Control) Regulations, Chapte",
+      "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>道路交通</strong><strong>(</strong><strong>交通管制</strong><strong>)</strong><strong>規例（第</strong><strong>374</strong><strong>章，附屬法例</strong><strong>G</strong><strong>）</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>撤銷粉嶺凱榮路</strong><strong>限制區</strong></span></div>\n<p><strong> </strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 本人現行使《道路交通(交通管制)規例》(第374章，附屬法例G)第14("
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zones On Lok Yip Road And On Fuk Street, Fanling",
+      "title_tc": "粉嶺樂業路及安福街限制區",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (Chapter 374 SUB. LEG. G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong> </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>RESTRICTED ZONES ON LOK YIP ROAD AND ON FUK STREET, FANLING</strong></span><strong> </strong></div>\n<p><span><br />&nbsp; &nbsp; &nbsp; ",
+      "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>道路交通(</strong><strong>交通管制)</strong><strong>規例 (</strong><strong>第</strong><strong>374</strong><strong>章</strong><strong>，</strong><strong>附屬法例</strong><strong>G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>粉嶺</strong><strong>樂業路及安福街</strong><strong>限制</strong><strong>區</strong></span></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 本人現行使《道路交通(交通管制)規例》"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zones On Ma Tak Road, Ma Sik Road And Wo Lok Lane, Fanling",
+      "title_tc": "粉嶺馬得路、馬適路及和樂里限制區",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (Chapter 374 SUB. LEG. G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong> </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>RESTRICTED ZONES ON </strong><strong>MA TAK ROAD, MA SIK ROAD </strong><strong>AND WO LOK LANE, FANLING</strong></span></div>\n<p><br />&",
+      "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>道路交通(</strong><strong>交通管制)</strong><strong>規例 (</strong><strong>第</strong><strong>374</strong><strong>章</strong><strong>，</strong><strong>附屬法例</strong><strong>G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>粉嶺</strong><strong>馬得路、馬適路及和樂里</strong><strong>限制</strong><strong>區</strong></span></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 本人現行使《道路交通(交通管制"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zones in Kwu Tung Road and Kwu Tung North Road",
+      "title_tc": "古洞路及古洞北路限制區",
+      "content_en": "<p style=\"text-align: center;\"><strong><u>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)<br /></u></strong><strong><u>RESTRICTED ZONES IN KWU TUNG ROAD AND KWU TUNG NORTH ROAD</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>In exercise of the powers vested in me under regulation 14(1)(b) of the Road Traffic (Traffic Control) Regulations, Chapter 374G, I hereby direct that with effect from 7.00 a.m. on 6 June 2026, the following road sections will be designated as restricted zones",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>道路交通</u></strong><strong><u>(</u></strong><strong><u>交通管制</u></strong><strong><u>)</u></strong><strong><u>規例</u><span style=\"text-decoration: underline;\">(</span></strong><strong><u>第</u></strong><strong><u>374G</u></strong><strong><u>章</u></strong><strong><u>)<br /></u></strong><strong><u>古洞路及古洞北路</u></strong><strong><u>限制區</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>本人現行使《道路交通(交通管制)規例》(第374G章)第14(1)(b)條所賦予的權力，下令由2026年6月6日上午7時起，下列路段全日24小時劃為限制區："
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zones On Fanling Bypass, Fung Ling Road, Sha Tau Kok Road – Lung Yeuk Tau And On Kui Street, Fanling",
+      "title_tc": "粉嶺粉嶺繞道、鳳嶺路、沙頭角公路-龍躍頭段及安居街限制區",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (Chapter 374 SUB. LEG. G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong> </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>RESTRICTED ZONES ON </strong><strong>FANLING BYPASS, FUNG LING ROAD,&nbsp;</strong><strong>SHA TAU KOK ROAD &ndash; LUNG YEUK TAU AND ON",
+      "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>道路交通(</strong><strong>交通管制)</strong><strong>規例 (</strong><strong>第</strong><strong>374</strong><strong>章</strong><strong>，</strong><strong>附屬法例</strong><strong>G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>粉嶺</strong><strong>粉嶺繞道</strong><strong>、</strong><strong>鳳嶺路、沙頭角公路</strong><strong>-</strong><strong>龍躍頭段及安居街</strong><strong>限制</strong><strong>區</"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zones in Kwu Tung North",
+      "title_tc": "古洞北限制區",
+      "content_en": "<p style=\"text-align: center;\"><strong><u>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)<br /></u></strong><strong><u>RESTRICTED ZONES IN KWU TUNG NORTH</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;In exercise of the powers vested in me under regulation 14(1)(b) of the Road Traffic (Traffic Control) Regulations, Chapter 374G, I hereby direct that with effect from 7.00 a.m. on 1 May 2026, the following road sections will be designated as restricted zones 24 hours daily:</p>\n<ol style",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>道路交通</u></strong><strong><u>(</u></strong><strong><u>交通管制</u></strong><strong><u>)</u></strong><strong><u>規例</u></strong><strong><u>(</u></strong><strong><u>第</u></strong><strong><u>374G</u></strong><strong><u>章</u></strong><strong><u>)<br /></u></strong><strong><u>古洞</u></strong><strong><u>北</u></strong><strong><u>限制區</u></strong></p>\n<p><strong><u> </u></strong></p>\n<p>本人現行使《道路交通(交通管制)規例》(第374G章)第14(1)(b)條所賦予的權力，下令由2026年5月1日上午7時起，下列路段全日24小時劃為限制區：</p>\n<"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zones on Pak Sau Road and Heung Tsz Road, Kwu Tung",
+      "title_tc": "古洞柏壽路及鄉梓路限制區",
+      "content_en": "<p style=\"text-align: center;\"><strong><u>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)<br /></u></strong><strong><u>RESTRICTED ZONES ON<br /></u></strong><strong><u>PAK SAU ROAD AND HEUNG TSZ ROAD, KWU TUNG</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp;In exercise of the powers vested in me under regulation 14(1)(b) of the Road Traffic (Traffic Control) Regulations, Chapter 374G, I hereby direct that with effect from 10 a.m. on 3 April 2026, the following road sections will be designated ",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>道路交通</u></strong><strong><u>(</u></strong><strong><u>交通管制</u></strong><strong><u>)</u></strong><strong><u>規例</u></strong><strong><u>(</u></strong><strong><u>第</u></strong><strong><u>374G</u></strong><strong><u>章</u></strong><strong><u>)<br /></u></strong><strong><u>古洞柏壽路及鄉梓路</u></strong><strong><u>限制區</u></strong></p>\n<p style=\"text-align: left;\">&nbsp; &nbsp; &nbsp; &nbsp;本人現行使《道路交通(交通管制)規例》(第374G章)第14(1)(b)條所賦予的權力，下令由2026年4月3日上午10時起，下列路段全日24小時劃為限制區：<br"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zones On Jockey Club Road And The Unnamed Access Road Leading To Wong Kong Shan, Fanling",
+      "title_tc": "粉嶺馬會道及通往黃崗山的未命名通路限制區",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (Chapter 374 SUB. LEG. G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong> </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>RESTRICTED ZONES ON JOCKEY CLUB</strong><strong> ROAD AND THE UNNAMED ACCESS ROAD LEADING TO WONG KONG SHAN, FANLING</strong></span><str",
+      "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>道路交通(</strong><strong>交通管制)</strong><strong>規例 (</strong><strong>第</strong><strong>374</strong><strong>章</strong><strong>，</strong><strong>附屬法例</strong><strong>G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>粉嶺馬會道及通往黃崗山的未命名通路</strong><strong>限制</strong><strong>區</strong></span></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 本人現行使《道路交通(交通管制)規例》(第374章，附屬"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Restricted Zone On Pak Wo Road, Fanling",
+      "title_tc": "粉嶺百和路限制區",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (Chapter 374 SUB. LEG. G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong> </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>RESTRICTED ZONE ON PAK</strong><strong> WO ROAD, FANLING</strong></span><strong> </strong></div>\n<p><span><br />&nbsp; &nbsp; &nbsp; &nb",
+      "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>道路交通(</strong><strong>交通管制)</strong><strong>規例 (</strong><strong>第</strong><strong>374</strong><strong>章</strong><strong>，</strong><strong>附屬法例</strong><strong>G)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>粉嶺</strong><strong>百和路</strong><strong>限制</strong><strong>區</strong></span></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 本人現行使《道路交通(交通管制<span>)<"
+    },
+    {
+      "feed": "Clearways",
+      "title_en": "Prohibited Zone for Vehicles Exceeding 5.5 Tonnes in Gross Weight on Ma Tso Lung Road, North District",
+      "title_tc": "北區馬草壟路總重量超逾5.5公噸車輛禁區",
+      "content_en": "<div style=\"text-align: center;\">ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)</div>\n<div style=\"text-align: center;\"><strong> </strong></div>\n<div style=\"text-align: center;\"><strong>PROHIBITED ZONE FOR VEHICLES EXCEEDING 5.5 TONNES IN GROSS WEIGHT</strong></div>\n<div style=\"text-align: center;\"><strong>ON MA TSO LUNG ROAD, NORTH DISTRICT&nbsp;</strong></div>\n<p><br />In exercise of the powers vested in me under regulation (14)(1)(a) of the Road Traffic (Traffic Control) Regulations",
+      "content_tc": "<div style=\"text-align: center;\">道路交通 (交通管制) 規例 (第374G章)</div>\n<div style=\"text-align: center;\"><strong>北區馬草壟路總重量超逾</strong><strong>5.5</strong><strong>公噸車輛禁區</strong></div>\n<p><br />本人現行使《道路交通(交通管制)規例》(第374G章)第14(1)(a)條所賦予的權力，下令由2025年5月16日上午11時起，馬草壟路近羅湖練靶場往蠔殼圍方向的路段全日24小時劃為總重量超逾5.5公噸車輛的禁區。</p>\n<p>除經由運輸署署長發給許可證者外，機動車輛司機一律禁止將重量超逾5.5公噸的車輛駛入上述禁區。</p>\n<p>有關地點將設置適當交通標誌，表明禁區範圍。</p>\n<p style=\"text-align: right;\">運輸署署長李頌恩</p>"
+    },
+    {
+      "feed": "Clearways",
       "title_en": "Prohibited Zone for Vehicles Exceeding 5.5 Tonnes in Gross Weight on Fai King Road, North District",
       "title_tc": "北區快景路總重量超逾5.5公噸車輛禁區",
       "content_en": "<div style=\"text-align: center;\">ROAD TRAFFIC (TRAFFIC CONTROL) REGULATIONS (CHAPTER 374G)</div>\n<div style=\"text-align: center;\"><strong> </strong></div>\n<div style=\"text-align: center;\"><strong>PROHIBITED ZONE FOR VEHICLES EXCEEDING 5.5 TONNES IN GROSS WEIGHT</strong></div>\n<div style=\"text-align: center;\"><strong>ON FAI KING ROAD, NORTH DISTRICT</strong></div>\n<p><br />In exercise of the powers vested in me under regulation (14)(1)(a) of the Road Traffic (Traffic Control) Regulations, Chapter",
@@ -8029,6 +8106,13 @@
       "title_tc": "開辦城巴 A26P 號線 (油塘公共運輸交匯處 往 機場(地面運輸中心))",
       "content_en": "<p style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\"><span style=\"font-size: small;\">TRAFFIC ADVICE</span></span></strong></p>\n<p style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\"><span style=\"font-size: small;\">Introduction of CTB Route No. A26P<br />(Yau Tong Public Transport Interchange to Airport (Ground Transportation Centre))</span></span></strong></p>\n<p><span style=\"font-size: small;\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Membe",
       "content_tc": "<p style=\"text-align: center;\"><span style=\"font-size: small;\"><strong><span style=\"text-decoration: underline;\">交通通告</span></strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: small;\"><strong><span style=\"text-decoration: underline;\">開辦城巴A26P號線 (油塘公共運輸交匯處 往 機場(地面運輸中心))</span></strong></span></p>\n<p><span style=\"font-size: small;\">　　公眾人士請注意，由2019年12月8日(星期日)起，城巴第A26P號線將會投入服務，服務詳情如下：</span></p>\n<p><span style=\"font-size: small;\"><strong>(i)&nbsp;&nbsp;&nbsp;<span style=\"text"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Service Enhancement of CTB Route No. 795 (Tseung Kwan O Industrial Estate – Hoi Tat Public Transport Interchange)",
+      "title_tc": "城巴第795號線（將軍澳工業邨—海達公共運輸交匯處）加強服務",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Service Enhancement of CTB Route No. 795</strong></span></div>\n<div style=\"text-align: center;\"><strong><u>(Tseung Kwan O Industrial Estate &ndash; Hoi Tat Public Transport Interchange)</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that CTB Route No. 795 (Tseung Kwan O Industrial Estat",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>城巴第</u></strong><strong><u>795</u></strong><strong><u>號線（</u></strong><strong><u>將軍澳工業邨</u></strong><strong><u>&mdash;</u></strong><strong><u>海達公共運輸交匯處）</u></strong><strong><u>加強服務</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，城巴第795號線（將軍澳工業邨&mdash;海達公共運輸交匯處）將於<strong>2027</strong><strong>年</strong><strong>1</strong><strong>月</strong><strong>1</strong><strong"
     },
     {
       "feed": "Public Transports",
@@ -8694,41 +8778,6 @@
       "title_tc": "馬鞍山路近錦駿苑新巴士站啟用",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice<br />Commissioning of New Bus Stops </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>at Ma On Shan Road near Kam Chun Court</u></strong></div>\n<p><strong><u> </u></strong></p>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp;</p>\n<div style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that, upon the completion of the new bus laybys at Ma On Shan Road southbound near Kam Chun Court",
       "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>馬鞍山路近錦駿苑新巴士站啟用</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp;</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，因應馬鞍山路﹙南行﹚近錦駿苑及馬鞍山路﹙北行﹚錦駿苑對面的新巴士停車灣竣工，馬鞍山路﹙來回方向﹚近錦駿苑的新巴士站將於2024年6月16日﹙星期日﹚上午5時起啟用，下列專營巴士及專線小巴路線將於當日首班車起增設錦駿苑中途站，詳情如下：</p>\n<p></p>\n<table width=\"0\" border=\"1\" height=\"1259\" style=\"border-collapse: collapse; width: 79.4081%; margin-left: auto; margin-right: auto;\">\n<tbody>\n<tr>\n<td "
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustment of N.T. GMB Route Nos. 60K (60P, 60R), 61M, 61S and 62K",
-      "title_tc": "新界專線小巴第60K（60P, 60R）、61M、61S及62K調整車費",
-      "content_en": "<p style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Traffic Advice</strong></span><br /><span style=\"text-decoration: underline;\"><strong>Fare Adjustment of N.T. GMB Route Nos. 60K (60P, 60R), 61M, 61S and 62K</strong></span></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of public are advised that the fares of N.T. GMB Route No. 60K (60P, 60R), 61M, 61S and 62K will be revised with effect from 16 June 2024 (Sunday) as follows:</p>\n<table border=\"1\" style=\"border-collaps",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>新界專線小巴第</u></strong><strong><u>60K</u></strong><strong><u>（</u></strong><strong><u>60P, 60R</u></strong><strong><u>）、</u></strong><strong><u>61M</u></strong><strong><u>、</u></strong><strong><u>61S</u></strong><strong><u>及</u></strong><strong><u>62K</u></strong><strong><u>調整車費</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，新界專線小巴第60K (包括 60P及60R)、61M、61S及62K號線將由2024年6月16日(星期日)起調整車費，詳情如下：</p>\n<table border=\"1\" sty"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustment of N.T. GMB Route Nos. 807A, 807B, 807C, 807K, 807S and 807X",
-      "title_tc": "新界專線小巴第807A、807B、807C、807K、807S及807X號線調整車費",
-      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Traffic Advice</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong> </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Fare Adjustment of N.T. GMB Route Nos. 807A, 807B, 807C, 807K, 807S and 807X</strong></span></div>\n<p></p>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; Members of the public a",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴</u></strong><strong><u>第</u></strong><strong><u>807A</u></strong><strong><u>、</u></strong><strong><u>807B</u></strong><strong><u>、</u></strong><strong><u>807C</u></strong><strong><u>、</u></strong><strong><u>807K</u></strong><strong><u>、</u></strong><strong><u>807S</u></strong><strong><u>及</u></strong><strong><u>807X</u></strong><strong><u>號線</u></strong><strong><u>調整</u></strong"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Re-routeing of KMB Special Departures Route No. 287P (Shui Chuen O – Mong Kok)",
-      "title_tc": "九巴特別班次第287P號線（水泉澳 — 旺角）更改行車路線",
-      "content_en": "<p style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong><strong><u>Re-routeing of KMB Special Departures Route No. 287P (Shui Chuen O &ndash; Mong Kok)</u></strong></p>\n<p><strong> </strong></p>\n&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the routeing of KMB Special Departures Route No. 287P (Shui Chuen O &ndash; Mong Kok) will be altered and the terminal point will be revised from Mong Kok to Yau Ma Tei with effect from 22 April 2024 (Monday). Details a",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u>九巴特別班次第287P</u></strong><strong><u>號線（水泉澳 &mdash; </u></strong><strong><u>旺角）更改行車路線</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，九巴第287P號線（水泉澳 - 旺角）將於2024年4月22日（星期一）起更改行車路線，終點站由旺角遷往油麻地，詳情如下：</p>\n<table border=\"1\" style=\"border-collapse: collapse; width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 33.3333%;\"></td>\n<td style=\"width: 33.3333%;\">路線</td>\n<td style=\"width: 33.3333%;\">巴士站點</td>\n</tr>\n<tr>\n<td style=\"width"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Opening of Passenger Waiting Hall  at Ma On Shan Town Centre Public Transport Terminus",
-      "title_tc": "馬鞍山市中心公共交通總站乘客候車室啟用",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>T</u></strong><strong><u>raffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Opening of Passenger Waiting Hall </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>at Ma On Shan Town Centre Public Transport Terminus</u></strong></div>\n<p><strong><u> </u></strong></p>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the air-conditioned passenger waiting hall adjacent t",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>馬鞍山市中心公共交通總站乘客候車室啟用<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; 公眾人士請注意，馬鞍山市中心公共交通總站4號月台鄰近的乘客冷氣候車室將於2024年3月24日﹙星期日﹚早上5時20分啟用。</p>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; 同時，九巴第87D號線﹙往紅磡方向﹚及第87K號線﹙往大學站方向﹚的巴士站將由2024年3月24日﹙星期日﹚早上5時30分起，遷移至馬鞍山市中心公共交通總站4號月台。詳情如下：</p>\n<p></p>\n<p></p>\n<table width=\"0\" border=\"1\" height=\"449\" style=\"border-collapse: collapse; width: 69.5679%; margin-left: a"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Re-routeing of Special Departure of Cross Harbour Bus Route No. 680 (Chung On – Admiralty Station (East))",
-      "title_tc": "過海隧道巴士第680號線特別班次(頌安–金鐘站(東))更改行車路線",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Re-routeing of Special Departure of </u></strong><strong><u>Cross Harbour Bus Route No. 680</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>(Chung On &ndash; Admiralty Station (East))</u></strong></div>\n<p></p>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are a",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"><strong><u>過海隧道巴士第</u></strong><strong><u>680<span>號線特別班次</span></u></strong><strong><u>(</u></strong><strong><u>頌安&ndash;金鐘站</u></strong><strong><u>(</u></strong><strong><u>東</u></strong><strong><u>))</u></strong><strong><u>更改行車路線</u></strong></div>\n<p><strong><u> </u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，由2023年12月18日(星期一)起，過海隧道巴士第680號線特別班次 "
     },
     {
       "feed": "Public Transports",
