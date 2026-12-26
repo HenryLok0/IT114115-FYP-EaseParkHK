@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T15:32:28+08:00",
-  "park_count": 592,
+  "updated_at": "2026-12-26T18:56:41+08:00",
+  "park_count": 591,
   "parks": {
     "27": {
       "park_id": "27",
@@ -316,26 +316,6 @@
       "spaces": {
         "privateCar": 53,
         "motorCycle": 0,
-        "LGV": 0,
-        "HGV": 0,
-        "coach": 0,
-        "CV": null
-      }
-    },
-    "104": {
-      "park_id": "104",
-      "name_en": "AIRSIDE",
-      "name_tc": "AIRSIDE",
-      "district_en": "Wong Tai Sin District",
-      "district_tc": "黃大仙區",
-      "displayAddress_en": "AIRSIDE, 2 Concorde Road, Kai Tak, San Po Kong, KLN",
-      "displayAddress_tc": "九龍新蒲崗香港九龍啟德協調道2號AIRSIDE",
-      "latitude": 22.33124094,
-      "longitude": 114.198246,
-      "opening_status": "OPEN",
-      "spaces": {
-        "privateCar": 851,
-        "motorCycle": 87,
         "LGV": 0,
         "HGV": 0,
         "coach": 0,
