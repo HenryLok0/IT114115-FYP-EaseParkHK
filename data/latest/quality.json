@@ -1,63 +1,63 @@
 {
-  "collected_at": "2026-12-27T20:05:30+08:00",
+  "collected_at": "2026-12-28T02:01:23+08:00",
   "park_count": 587,
   "vehicles": {
     "privateCar": {
       "reported": 577,
-      "available": 500,
-      "unavailable": 77,
+      "available": 499,
+      "unavailable": 78,
       "types": {
-        "A": 563,
+        "A": 554,
         "B": 10,
-        "C": 4,
+        "C": 13,
         "other": 0
       },
       "stale": {
-        "over_30min": 48,
-        "over_2h": 21,
-        "over_1d": 5
+        "over_30min": 56,
+        "over_2h": 45,
+        "over_1d": 7
       },
-      "max_lag_minutes": 105451.5,
-      "median_lag_minutes": 2.9,
-      "available_pct": 85.18
+      "max_lag_minutes": 105807.3,
+      "median_lag_minutes": 3.9,
+      "available_pct": 85.01
     },
     "motorCycle": {
       "reported": 83,
-      "available": 70,
-      "unavailable": 13,
+      "available": 69,
+      "unavailable": 14,
       "types": {
-        "A": 82,
+        "A": 80,
         "B": 1,
-        "C": 0,
+        "C": 2,
         "other": 0
       },
       "stale": {
         "over_30min": 19,
-        "over_2h": 9,
+        "over_2h": 14,
         "over_1d": 1
       },
-      "max_lag_minutes": 6322.2,
-      "median_lag_minutes": 4.2,
-      "available_pct": 11.93
+      "max_lag_minutes": 6678.1,
+      "median_lag_minutes": 9.3,
+      "available_pct": 11.75
     },
     "LGV": {
       "reported": 62,
-      "available": 53,
-      "unavailable": 9,
+      "available": 51,
+      "unavailable": 11,
       "types": {
-        "A": 60,
+        "A": 59,
         "B": 2,
-        "C": 0,
+        "C": 1,
         "other": 0
       },
       "stale": {
-        "over_30min": 14,
-        "over_2h": 8,
+        "over_30min": 15,
+        "over_2h": 7,
         "over_1d": 2
       },
-      "max_lag_minutes": 6322.2,
-      "median_lag_minutes": 4.9,
-      "available_pct": 9.03
+      "max_lag_minutes": 6678.1,
+      "median_lag_minutes": 9.3,
+      "available_pct": 8.69
     },
     "HGV": {
       "reported": 28,
@@ -71,11 +71,11 @@
       },
       "stale": {
         "over_30min": 8,
-        "over_2h": 3,
+        "over_2h": 5,
         "over_1d": 3
       },
-      "max_lag_minutes": 7467.8,
-      "median_lag_minutes": 57.7,
+      "max_lag_minutes": 7823.7,
+      "median_lag_minutes": 61.0,
       "available_pct": 4.43
     },
     "coach": {
@@ -89,12 +89,12 @@
         "other": 0
       },
       "stale": {
-        "over_30min": 3,
-        "over_2h": 0,
+        "over_30min": 1,
+        "over_2h": 2,
         "over_1d": 0
       },
-      "max_lag_minutes": 101.0,
-      "median_lag_minutes": 3.8,
+      "max_lag_minutes": 314.7,
+      "median_lag_minutes": 5.1,
       "available_pct": 1.02
     },
     "CV": {
@@ -112,13 +112,13 @@
         "over_2h": 0,
         "over_1d": 0
       },
-      "max_lag_minutes": 4.1,
-      "median_lag_minutes": 2.5,
+      "max_lag_minutes": 4.9,
+      "median_lag_minutes": 3.3,
       "available_pct": 0.17
     }
   },
   "coverage": {
-    "privateCar_available_pct": 85.18,
-    "privateCar_unavailable_pct": 13.12
+    "privateCar_available_pct": 85.01,
+    "privateCar_unavailable_pct": 13.29
   }
 }
