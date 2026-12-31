@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-31T08:48:18+08:00",
+  "updated_at": "2026-12-31T15:36:37+08:00",
   "park_count": 590,
   "parks": {
+    "12": {
+      "park_id": "12",
+      "name_en": "Amoy Plaza",
+      "name_tc": "淘大商場",
+      "district_en": "Kwun Tong District",
+      "district_tc": "觀塘區",
+      "displayAddress_en": "77 Ngau Tau Kok Raod, Kowloon Bay, KLN",
+      "displayAddress_tc": "九龍九龍灣牛頭角道77號",
+      "latitude": 22.32470074,
+      "longitude": 114.21675324,
+      "opening_status": "OPEN",
+      "spaces": {
+        "privateCar": 389,
+        "motorCycle": 30,
+        "LGV": 5,
+        "HGV": 3,
+        "coach": 0,
+        "CV": null
+      }
+    },
     "27": {
       "park_id": "27",
       "name_en": "Yau Lai Shopping Centre Carpark",
@@ -218,26 +238,6 @@
         "motorCycle": 0,
         "LGV": 0,
         "HGV": 7,
-        "coach": 0,
-        "CV": null
-      }
-    },
-    "88": {
-      "park_id": "88",
-      "name_en": "Public Vehicle Parking, 8 Yan Yue Wai, Yau Tong",
-      "name_tc": "油塘仁宇圍8號公眾停車場",
-      "district_en": "Kwun Tong District",
-      "district_tc": "觀塘區",
-      "displayAddress_en": "Public Vehicle Parking, 8 Yan Yue Wai, Yau Tong, KLN",
-      "displayAddress_tc": "九龍油塘仁宇圍8號公眾停車場",
-      "latitude": 22.292238,
-      "longitude": 114.236683,
-      "opening_status": "OPEN",
-      "spaces": {
-        "privateCar": 122,
-        "motorCycle": 0,
-        "LGV": 24,
-        "HGV": 25,
         "coach": 0,
         "CV": null
       }
