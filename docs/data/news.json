@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-02T06:54:44+08:00",
+  "collected_at": "2027-01-02T11:01:34+08:00",
   "notices": [
     {
       "feed": "Temporary Road Closure",
@@ -2152,6 +2152,13 @@
     },
     {
       "feed": "Special Traffic and Transport Arrangement",
+      "title_en": "Traffic and Transport Arrangements for Commissioning of Central Kowloon Bypass (Kowloon Bay Section) [Festival/Events]",
+      "title_tc": "中九龍繞道（九龍灣段）啟用的交通及運輸安排 [節慶/活動]",
+      "content_en": "<p style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\">TRAFFIC ADVICE</span><br /><span style=\"text-decoration: underline;\">Traffic and Transport Arrangements for Commissioning of <br />Central Kowloon Bypass (Kowloon Bay Section)</span><br /></strong></p>\n<strong></strong><strong>&nbsp; &nbsp; &nbsp; &nbsp;(A) </strong> <strong><u>Traffic Arrangements<br /></u></strong><br />\n<p style=\"padding-left: 80px;\">Members of the public are advised that Central Kowloon Bypass (",
+      "content_tc": "<p style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\">交通通告<br /></span></strong><strong><span style=\"text-decoration: underline;\">中九龍繞道（九龍灣段）啟用的交通及運輸安排</span><br /></strong></p>\n<strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(A)&nbsp; <u>交通安</u></strong><strong><u>排<br /></u></strong><br />\n<p style=\"padding-left: 80px;\">公眾人士請注意，中九龍繞道（九龍灣段）將於2026年12月6日（星期日）上午7時通車。有關路段將設置適當交通標誌及道路標記，指示駕駛人士使用合適道路進出繞道及前往不同目的地。</p>\n<p style=\"padding-left: 80px;\">市民可致電1823、瀏覽運輸署網頁(www.td.gov.hk)"
+    },
+    {
+      "feed": "Special Traffic and Transport Arrangement",
       "title_en": "Temporary Traffic Arrangement on Ma Sik Road, Fanling",
       "title_tc": "粉嶺馬適路臨時交通安排",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic Arrangement on Ma Sik Road, Fanling</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that to facilitate construction works, the northern kerbside lay-by of Ma Sik Road eastbound from a point about 140 metres west of its junction with Fan Leng Lau Road to a point about 110 metres west of the same junction<span> ",
@@ -2310,13 +2317,6 @@
       "title_tc": "粉嶺馬會道臨時交通安排 [道路工程]",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Traffic Arrangements on Jockey Club Road, Fanling</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate road works, the slow lane of Jockey Club Road northbound from a point about 105 metres south of its junction with San Wan Road to a point about 125 metres south of the same junction will be temporarily closed to al",
       "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>粉嶺馬會道臨時交通安排</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合道路工程，粉嶺馬會道(北行)由其與新運路交界以南約105米處起，至同一交界以南約125米處止的一段慢線，將於2026年7月6日上午10時至2027年1月31日晚上6時期間臨時封閉，禁止所有車輛駛入。<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 有關地點將設置適當的交通標誌，指導駕駛人士。駕駛人士請遵照現場指示，並小心駕駛。</p>"
-    },
-    {
-      "feed": "Special Traffic and Transport Arrangement",
-      "title_en": "Extension of Temporary Traffic Arrangements on Long Wo Road, Yuen Long",
-      "title_tc": "延長元朗朗和路臨時交通安排的實施期限",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Extension of Temporary Traffic Arrangements on Long Wo Road, Yuen </u></strong><strong><u>Long</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate road works, all vehicles will continue to be prohibited from making U-turn movement on the section of Long Wo Road westbound near Wong Uk Tsuen and an unnamed access road leading to Long",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>延長</u></strong><strong><u>元朗朗和路臨時交通安排</u></strong><strong><u>的實施期限</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合道路工程，由2026年7月1日凌晨零時至2027年1月1日凌晨零時期間，所有車輛將繼續禁止在近黃屋村的一段朗和路(西行)及通往朗和路迴旋處的未命名通路掉頭。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 沿朗和路的受影響車輛，將改經朗和路(西行)、朗日路(南行)、朗明街(東行)，朗明街(北行)及朗和路(東行)。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 有關地點已設置適當交通標誌及道路標記，指導駕駛人士。</p>"
     },
     {
       "feed": "Special Traffic and Transport Arrangement",
@@ -2730,20 +2730,6 @@
       "title_tc": "延長臨時遷移佐敦炮台街電單車及貨車泊車位",
       "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br />Extension of Temporary Relocation of Motorcycle and Goods Vehicles Parking Spaces on Battery Street, Jordan</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;Motorists are advised that to facilitate works, 7 nos. of motorcycle parking spaces on Battery Street near Pak Hoi Street will continue to be temporarily relocated to Pak Hoi Street and 2 nos. of goods vehicles parking spaces on Battery Street near Pak Hoi Street will continue to be",
       "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br />延長臨時遷移佐敦炮台街電單車及貨車泊車位</u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合工程，由2026年12月31日下午6時至2027年3月31日下午6時，位於炮台街近北海街的7個電單車泊車位，將繼續臨時遷移至北海街。而位於炮台街近北海街的2個貨車泊車位，將繼續臨時向南遷移約115米至油尖旺多元文化活動中心。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 有關地點已設置適當交通標誌，指導駕駛人士。</p>\n<strong><u><br /></u></strong>"
-    },
-    {
-      "feed": "Other Notices",
-      "title_en": "Temporary Suspension of Metered Parking Spaces on Sai Yeung Choi Street South, Mong Kok",
-      "title_tc": "暫時停用旺角西洋菜南街的收費錶泊車位",
-      "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br />Temporary Suspension of Metered Parking Spaces on Sai Yeung Choi Street South, Mong Kok<br /></u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate the Police's traffic and crowd management measures on Sai Yeung Choi Street South and Bute Street, 14 metered parking spaces (nos. 5899A, 5900AB, 5901AB, 5904B, 5910AB, 5911AB, 5912AB and 5913AB) on Sai Yeung Choi Street South near Bute Street will be tem",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br />暫時停用旺角西洋菜南街的收費錶泊車位<br /></u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;駕駛人士請注意，為配合警方於西洋菜南街及弼街實施的交通及人群管理措施，14個位於西洋菜南街近弼街的收費錶泊車位（編號: 5899A、5900AB、5901AB、5904B、5910AB、5911AB、5912AB及5913AB），將由2026年12月31日晚上9時起至2027年1月1日上午7時止暫時停用。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;有關地點將設置適當交通標誌，指導駕駛人士。</p>"
-    },
-    {
-      "feed": "Other Notices",
-      "title_en": "Temporary Suspension of Metered Parking Spaces on Portland Street, Mong Kok",
-      "title_tc": "暫時停用旺角砵蘭街的收費錶泊車位",
-      "content_en": "<p style=\"text-align: center;\"><strong><u>TRAFFIC ADVICE<br />Temporary Suspension of Metered Parking Spaces on Portland Street, Mong Kok<br /></u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;Motorists are advised that to facilitate the Police's traffic and crowd management measures on Portland Street and Arran Street, 11 metered parking spaces (nos. 6334AB, 6335AB, 6336A, 6339B, 6340AB, 6341AB and 6342B) on Portland Street near Arran Street will be temporarily suspended from 9.00 p.m. on 31 Dece",
-      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告<br />暫時停用旺角砵蘭街的收費錶泊車位<br /></u></strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;駕駛人士請注意，為配合警方於砵蘭街及鴉蘭街實施的交通及人群管理措施，11個位於砵蘭街近鴉蘭街的收費錶泊車位（編號: 6334AB、6335AB、6336A、6339B、6340AB、6341AB及6342B），將由2026年12月31日晚上9時起至2027年1月1日上午7時止暫時停用。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;有關地點將設置適當交通標誌，指導駕駛人士。</p>\n<p><strong><u></u></strong></p>"
     },
     {
       "feed": "Other Notices",
@@ -4368,13 +4354,6 @@
       "title_tc": "元朗連接錦河路的未命名通路增設電單車泊車位",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Provision of Motorcycle Parking Spaces </u></strong><strong><u>on the Unnamed Access Road</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Connecting Kam Ho Road, Yuen Long</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that with effect from 10.00 am on 5 October 2026, 20 motorcycle parking spaces will be provided on the unnamed ac",
       "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>元朗連接錦河路的未命名通路增設電單車泊車位</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，由2026年10月5日上午10時起，連接錦河路(南行)的未命名通路近港鐵錦田大樓將增設20個電單車泊車位。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 有關地點將設置適當交通標誌及道路標記，指導駕駛人士。</p>"
-    },
-    {
-      "feed": "Other Notices",
-      "title_en": "Temporary Suspension of Metered Parking Spaces on Lam Hau Tsuen Road, Yuen Long",
-      "title_tc": "臨時停用元朗欖口村路收費錶泊車位",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Suspension of Metered Parking Spaces on</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Lam Hau Tsuen Road</u></strong><strong><u>, Yuen Long</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that to facilitate watermain laying works, 10 metered parking spaces (Nos. 23017A, 23017B, 23018A, 23018B, 23019A, 23019B, 23026A, 23",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>臨時停用元朗欖口村路收費錶泊車位</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，為配合水管鋪設工程，位於欖口村路基督教香港信義會宏信書院對面的10個收費錶泊車位(第23017A、23017B、23018A、23018B、23019A、23019B、23026A、23026B、23027A及23027B號)，將於2026年10月2日上午8時至2027年1月2日上午8時臨時停用。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 有關地點將設置適當交通標誌，指導駕駛人士。</p>"
     },
     {
       "feed": "Other Notices",
@@ -7619,69 +7598,6 @@
     },
     {
       "feed": "Public Transports",
-      "title_en": "Fare Adjustments for New Territories Green Minibus Route Nos. 15, 15A, 15M, 16, 17, 17A & 17M",
-      "title_tc": "調整車費 新界專線小巴第15、15A、15M、16、17、17A及17M 號線",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Fare Adjustments for</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>New Territories Green Minibus Route Nos. 15, 15A, 15M, 16, 17, 17A &amp; 17M</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that New Territories Green Minibus Route Nos. 15, 15A",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>調整車費</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴第</u></strong><strong><u>15</u></strong><strong><u>、</u></strong><strong><u>15A</u></strong><strong><u>、</u></strong><strong><u>15M</u></strong><strong><u>、</u></strong><strong><u>16</u></strong><strong><u>、</u></strong><strong><u>17</u></strong><strong><u>、</u></strong><strong><u>17A</u></strong><strong><u>及</u>"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustments for New Territories Green Minibus Route Nos. 112M & 112A",
-      "title_tc": "調整車費_新界專線小巴第 112M及112A 號線",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Fare Adjustments for&nbsp;</u></strong><strong><u>New Territories Green Minibus Route Nos. 112M &amp; 112A</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that New Territories Green Minibus Route Nos. 112M &amp; 112A will adjust their fares with effect from 11 A",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>調整車費</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴第</u></strong><strong><u> 112M</u></strong><strong><u>及</u></strong><strong><u>112A </u></strong><strong><u>號線</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，新界專線小巴第112M及112A號線將由2025年8月11日(星期一)起調整車費，詳情如下：</p>\n<p></p>\n<table width=\"100%\" height=\"370\" style=\"border-collapse: collapse; widt"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustments for New Territories Green Minibus Route No. 108A",
-      "title_tc": "調整車費 新界專線小巴第 108A 號線",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Fare Adjustments for&nbsp;</u></strong><strong><u>New Territories Green Minibus Route No. 108A</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that New Territories Green Minibus Route No. 108A will adjust its fares with effect from 1 July 2025 (Tuesday). Details",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>調整車費</u></strong><strong><u>新界專線小巴第</u></strong><strong><u> 108A </u></strong><strong><u>號線</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，新界專線小巴第 108A號線將由2025年7月1日(星期二)起調整車費，詳情如下：</p>\n<p></p>\n<table width=\"100%\" style=\"border-collapse: collapse; width: 75.1588%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto; height: 189px;\""
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustment of New Territories Green Minibus Route Nos. 11, 11A, 11B, 11M, 11S and 12",
-      "title_tc": "新界專線小巴第11、11A、11B、11M、11S及12號線調整車費",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Fare Adjustment of New Territories Green Minibus Route Nos. 11, 11A, 11B, 11M, 11S and 12<br /><br /></u></strong></div>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the fares of New Territories Green Minibus (\"GMB\") Route Nos. 11, 11A, 11B, 11M, 11S an",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴第</u></strong><strong><u>11</u></strong><strong><u>、</u></strong><strong><u>11A</u></strong><strong><u>、</u></strong><strong><u>11B</u></strong><strong><u>、</u></strong><strong><u>11M</u></strong><strong><u>、</u></strong><strong><u>11S</u></strong><strong><u>及</u></strong><strong><u>12</u></strong><strong><u>號"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustments for New Territories Green Minibus Route Nos. 114A and 114B",
-      "title_tc": "調整車費 新界專線小巴第 114A 及 114B 號線",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Fare Adjustments for&nbsp;</u></strong><strong><u>New Territories Green Minibus Route Nos. 114A and 114B</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that New Territories Green Minibus (GMB) Routes Nos. 114A and 114B will adjust their fares with effect from 1",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>調整車費</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴第</u></strong><strong><u> 114A </u></strong><strong><u>及</u></strong><strong><u> 114B </u></strong><strong><u>號線</u></strong></div>\n<p><br /><br /></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，新界專線小巴第 114A 及 114B 號線將由2025年6月1日(星期日)起調整車費，詳情如下：</p>\n<p></p>\n<table width=\"100%\" style=\"border-collapse: collapse; "
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Service Adjustment of KMB Route No. 91S",
-      "title_tc": "九巴第91S號線服務調整",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Service Adjustment of KMB Route No. 91S<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that, with effect from 17 March 2025 (Monday), the terminating point of KMB Route No. 91S will be relocated to Kwun Tong Road outside Meyer Industrial Building. The depart",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong></div>\n<div style=\"text-align: center;\"><strong><u>九巴第</u></strong><strong><u>91S</u></strong><strong><u>號線</u></strong><strong><u>服務調整<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，由2025年3月17日(星期一)起，九巴第91S號線的總站將遷移至觀塘道美亞工業大廈外，並調整班次的開出時間、行車路線及巴士站點，詳情如下：</p>\n<table border=\"1\" style=\"border-collapse: collapse; width: 100%;\">\n<tbody>\n<tr>\n<td width=\"102\" style=\"width: 17.3442%; border: 1px solid #000000;\">\n<p>"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustment of New Territories Green Minibus Route Nos. 1, 1A, 1S, 2, 7, 9, 9A and 109M",
-      "title_tc": "新界專線小巴第1、1A、1S、2、7、9、9A及109M號線調整車費",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Fare Adjustment of New Territories Green Minibus </u></strong><strong><u>Route Nos. 1, 1A, 1S, 2, 7, 9, 9A and 109M<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the fares of New Territories Green Minibus (\"GMB\") Route Nos. 1, 1A, 1S, 2, 7, 9, 9A and 109M wi",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴第</u></strong><strong><u>1</u></strong><strong><u>、</u></strong><strong><u>1A</u></strong><strong><u>、</u></strong><strong><u>1S</u></strong><strong><u>、</u></strong><strong><u>2</u></strong><strong><u>、</u></strong><strong><u>7</u></strong><strong><u>、</u></strong><strong><u>9</u></strong><strong><u>、</u></strong><"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Re-organisation of New Territories Green Minibus Route Nos. 110 & 110A",
-      "title_tc": "新界專線小巴第110及110A號線服務重組",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong> </strong></div>\n<div style=\"text-align: center;\"><strong><u>Re-organisation of New Territories Green Minibus Route Nos. 110 &amp; 110A</u></strong></div>\n<p><strong> </strong></p>\n<p><strong> </strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that New Territories Green Minibus Route Nos. 110 &amp; 110A will amalgamate with effect from 25 Novem",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴第</u></strong><strong><u>110</u></strong><strong><u>及</u></strong><strong><u>110A</u></strong><strong><u>號線服務重組</u></strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，新界專線小巴第110及110A號線將由2024年11月25日（星期一）起合併。新的服務命名為專線小巴第110A號線，提供來往九龍灣宏照道及將軍澳的服務，並修改現時往調景嶺站方向於將軍澳的行車路線，調整服務時間及班次。詳情如下：</p>\n<p></p>\n<table width=\"102%\" style=\"border-collapse: collapse; width: 100%; heig"
-    },
-    {
-      "feed": "Public Transports",
-      "title_en": "Fare Adjustment of New Territories Green Minibus Route Nos. 3A, 3, 4A and 4",
-      "title_tc": "新界專線小巴第3A、3、4A及4號線調整車費",
-      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Fare Adjustment of New Territories Green Minibus Route Nos. 3A, 3, 4A and 4<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the fares of New Territories Green Minibus (GMB) Route Nos. 3A, 3, 4A and 4 will be adjusted with effect from 21 April 2024 (Sunday) as follows:</p>\n<table border=\"1\" sty",
-      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告<br /></u></strong><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>新界專線小巴第</u></strong><strong><u>3A</u></strong><strong><u>、</u></strong><strong><u>3</u></strong><strong><u>、</u></strong><strong><u>4A</u></strong><strong><u>及</u></strong><strong><u>4</u></strong><strong><u>號線調整車費<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，新界專線小巴第 3A、3、4A及4號線將於2024年4月21日(星期日)起調整車費，詳情如下：</p>\n<table border=\"1\" st"
-    },
-    {
-      "feed": "Public Transports",
       "title_en": "Fare Adjustment of New Territories Green Minibus Route Nos. 101M, 102, 102B, 102S and 111",
       "title_tc": "調整新界專線小巴第101M、102、102B、102S及111號線的車費",
       "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><span style=\"text-decoration: underline;\">Fare Adjustment of New Territories Green Minibus Route Nos. 101M, 102, 102B, 102S and 111<br /><br /></span></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the fares of N.T. GMB Route Nos. 101M, 102, 102B, 102S and 111 will be adjusted with effect from <u>4 February 202",
@@ -7854,6 +7770,69 @@
       "title_tc": "九巴第85P號線(泥涌 - 紅磡(紅鸞道)修改行車路線",
       "content_en": "<div style=\"text-align: center;\"><strong><span>Traffic Advice</span></strong><br /><br /><strong>Routing Alteration of </strong></div>\n<div style=\"text-align: center;\"><strong>KMB Route No. 85P (Nai Chung - Hung Hom (Hung Luen Road))</strong></div>\n<p></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that routing of KMB Route No. 85P (Nai Chung - Hung Hom (Hung Luen Road) will be altered with effect from 20 October 2026 (Tuesday), after routing alteration, both bounds of the ",
       "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告</u></strong><strong><u><br /></u></strong><strong><u>九巴第</u></strong><strong><u>85P</u></strong><strong><u>號線</u></strong><strong><u>(</u></strong><strong><u>泥涌</u></strong><strong><u> - </u></strong><strong><u>紅磡</u></strong><strong><u>(</u></strong><strong><u>紅鸞道</u></strong><strong><u>)</u></strong><strong><u>修改行車路線</u></strong></p>\n<p><strong> </strong></p>\n<p>&nbsp; &nbsp; &nbsp; 公眾人士請注意，由2026年10月20日(星期二)起，九巴第85P號線(泥涌 - 紅磡(紅鸞道)將修改行車路線，來回方向均繞經馬鞍"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Provision of Bus Lay-by and Shortening of Urban Taxi Stand on To Shek Street, Sha Tin",
+      "title_tc": "沙田多石街增設巴士停車灣及縮短市區的士站",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong><strong><u>Provision of Bus Lay-by and Shortening of Urban Taxi Stand<br /></u></strong></div>\n<div style=\"text-align: center;\"><strong><u>on To Shek Street, Sha Tin<br /><br /></u></strong></div>\n&nbsp; &nbsp; &nbsp; &nbsp; Motorists are advised that, with effect from 10.00 am on 16 October 2026, the urban taxi stand on To Shek Street outside Shui Chuen O Plaza will be shortened by 20 metres, and one bus lay-by will be",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>沙田多石街增設巴士停車灣及縮短市區的士站</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; 駕駛人士請注意，由2026年10月16日上午10時起，多石街近水泉澳廣場外的市區的士等候區將會縮短20米，並增設1個巴士停車灣。<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; 有關地點將設置適當交通標誌及道路標記，指導駕駛人士。</p>"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Routing Alteration of  KMB Route No. 87E (Nai Chung - Tsim Sha Tsui (Middle Road))",
+      "title_tc": "九巴第87E號線(泥涌 - 尖沙咀(中間道))修改行車路線",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Traffic Advice</strong></span><br /><span style=\"text-decoration: underline;\"><strong>Routing Alteration of </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>KMB Route No. 87E (Nai Chung - Tsim Sha Tsui (Middle Road))</strong></span></div>\n<p></p>\n<p style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that routing of Kow",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告</u></strong><strong><br /></strong><strong><u>九巴第</u></strong><strong><u>87E</u></strong><strong><u>號線</u></strong><strong><u>(</u></strong><strong><u>泥涌</u></strong><strong><u> - </u></strong><strong><u>尖沙咀</u></strong><strong><u>(</u></strong><strong><u>中間道</u></strong><strong><u>)</u></strong><strong><u>)</u></strong><strong><u>修改行車路線</u></strong></p>\n<p><strong> </strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，由2026年10月12日(星期一)起，九巴第87E號線(泥涌 "
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "NLB Route No. B12 (Wu Kai Sha Station Public Transport Interchange – Huanggang Port)",
+      "title_tc": "嶼巴開辦第 B12號線(烏溪沙站公共運輸交匯處—皇崗口岸)",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Traffic Advice</strong></span><br /><span style=\"text-decoration: underline;\"><strong>Introduction of </strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>NLB Route No. B12 (Wu Kai Sha Station Public Transport Interchange &ndash; Huanggang Port)</strong></span></div>\n<p styl",
+      "content_tc": "<p style=\"text-align: center;\"><strong><u>交通通告</u></strong><strong><u><br /><br /></u></strong><strong><u>嶼巴開辦第</u></strong><strong><u> </u></strong><strong><u>B12</u></strong><strong><u>號線</u></strong><strong><u>(</u></strong><strong><u>烏溪沙站公共運輸交匯處&mdash;皇崗口岸</u></strong><strong><u>)</u></strong></p>\n<p><strong> </strong></p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，由<u>2026</u><u>年</u><u>10</u><u>月</u><u>12</u><u>日</u><u>(</u><u>星期一</u><u>)</u>起，嶼巴將開辦第B12號線(烏溪沙站公共運輸交匯處&mdash;皇崗口岸)巴士服務。詳情如下：</p>\n"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "KMB Route No. N73 (Lok Ma Chau – Sha Tin Central) Renumbering as Route No. NB73 and Extension to Huanggang Port",
+      "title_tc": "九巴第N73號線（落馬洲 – 沙田市中心） 改稱第NB73號線並延長至皇崗口岸",
+      "content_en": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Traffic Advice</strong></span></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>KMB Route No. N73 (Lok Ma Chau &ndash; Sha Tin Central)</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>Renumbering as KMB Route No. NB73 and Extension to Huanggang Port<br /><br /></strong></span></d",
+      "content_tc": "<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>交通通告</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"text-decoration: underline;\"><strong>九巴第N73號線（落馬洲 &ndash; 沙田市中心）</strong></span><span style=\"text-decoration: underline;\"><strong>改稱九巴第NB73號線並延長至皇崗口岸</strong></span></div>\n<div></div>\n<div><span>&nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合新皇崗口岸啟用，九巴第N73號線（落馬洲 &ndash; 沙田市中心）的尾班車將於2026年10月12日（星期一）上午5時30分由沙田市中心開出，以及上午5時40分由新田公共運輸交匯處開出。2026年10月12日（星期一）晚上11時3"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Service Adjustment of Public Light Bus (Scheduled Service) Route No. 805S (Kam Ying Court – Mong Kok)",
+      "title_tc": "專線小巴第805S號線(錦英苑-旺角)的服務調整",
+      "content_en": "<div style=\"text-align: center;\"><strong><u><span>Traffic Advice</span></u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Service Adjustment of Public Light Bus (Scheduled Service) Route No. 805S</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>(Kam Ying Court &ndash; Mong Kok)</u></strong></div>\n<div style=\"text-align: center;\"><span> <br /></span></div>\n<div style=\"text-align: justify;\"><span>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the serv",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u> </u></strong></div>\n<div style=\"text-align: center;\"><strong><u>專線小巴第</u></strong><strong><u>805S</u></strong><strong><u>號線</u></strong><strong><u>(</u></strong><strong><u>錦英苑</u></strong><strong><u>-</u></strong><strong><u>旺角</u></strong><strong><u>)</u></strong><strong><u>的</u></strong><strong><u>服</u></strong><strong><u>務</u></strong><strong><u>調整</u></strong></div>\n<p><u> </u></p>"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Temporary Relocation of GMB Stop on Hin Keng Street, Tai Wai",
+      "title_tc": "臨時遷移大圍顯徑街小巴站",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice<br /></u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Temporary Relocation of GMB Stop on Hin Keng Street, Tai Wai<br /><br /></u></strong></div>\n<div style=\"text-align: justify;\">&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that in order to facilitate lift construction works, the GMB stop on Hin Keng Street westbound near Hin Keng Shopping Centre for New Territories GMB Route No. 63S will be temporarily r",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>臨時遷移大圍顯徑街小巴站</u></strong></div>\n<p style=\"text-align: justify;\"><br />&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，為配合升降機工程，由<span>2026</span>年<span>9</span>月<span>10</span>日上午<span>10</span>時至<span>2027</span>年<span>1</span>月<span>31</span>日晚上<span>6</span>時，位於顯徑街（西行）近顯徑商場的新界專線小巴第<span>63S</span>號線小巴站將臨時向東遷移約<span>15</span>米。<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; 專線小巴營辦商將會張貼通告，通知乘客上述的臨時安排。</p"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Addition of Bus Stop of KMB Route No. 81",
+      "title_tc": "九巴第81號線新增巴士站",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Addition of Bus Stop of KMB Route No. 81<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that one bus stop of KMB Route No. 81 will be added with effect from 31 August 2026 (Monday):</p>\n<table width=\"1043\" style=\"border-collapse: collapse; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto; height",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>九巴第</u></strong><strong><u>81</u></strong><strong><u>號線新增巴士站<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，九巴第81號線將於2026年8月31日（星期一）起新增巴士站，詳情如下：</p>\n<table style=\"border-collapse: collapse; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto;\">\n<tbody>\n<tr>\n<td style=\"width: 279px; border-color: #000000; border-style: solid; text-ali"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Addition of Bus Stop of KMB Route No. 287X",
+      "title_tc": "九巴第287X號線新增巴士站",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>Addition of Bus Stop of KMB Route No. 287X<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that one bus stop of KMB Route No. 287X will be added from 24 August 2026 to 27 February 2027 on trial. Details are as below:</p>\n<table style=\"border-collapse: collapse; border-color: #000000; border-style: solid; margin-left: auto; margi",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>九巴第</u></strong><strong><u>287X</u></strong><strong><u>號線新增巴士站<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，九巴第287X號線將由2026年8月24日至2027年2月27日試行新增巴士站，詳情如下：</p>\n<table style=\"border-collapse: collapse; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto; height: 77px;\">\n<tbody>\n<tr style=\"height: 14px;\">\n<td style=\"width: 206px; borde"
+    },
+    {
+      "feed": "Public Transports",
+      "title_en": "Service Adjustments of KMB Routes No. 89B and 80",
+      "title_tc": "九巴第89B及80號線服務改動",
+      "content_en": "<div style=\"text-align: center;\"><strong><u>Traffic Advice</u></strong></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"><strong><u>Service Adjustments of KMB Routes No. 89B and 80</u></strong></div>\n<p><br />&nbsp; &nbsp; &nbsp; &nbsp; Members of the public are advised that the services of KMB Routes No. 89B (Sha Tin Wai &ndash; Ngau Tau Kok) and No. 80 (Mei Lam &ndash; Kwun Tong Ferry Pier) will be amended with effect from 8 August 2026 (Saturday). Details are as ",
+      "content_tc": "<div style=\"text-align: center;\"><strong><u>交通通告</u></strong></div>\n<div style=\"text-align: center;\"><strong><u>九巴第</u></strong><strong><u>89B</u></strong><strong><u>及</u></strong><strong><u>80</u></strong><strong><u>號線服務改動<br /><br /></u></strong></div>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 公眾人士請注意，九巴第89B號（沙田圍 <span>&mdash; </span>牛頭角）及80號（美林 <span>&mdash; </span>觀塘碼頭）線將於2026年8月8日（星期六）起有下列服務改動：</p>\n<p><strong><u>九巴第</u></strong><strong><u>89B</u></strong><strong><u>（沙田圍</u></strong><strong><u> <span>&"
     },
     {
       "feed": "Public Transports",
